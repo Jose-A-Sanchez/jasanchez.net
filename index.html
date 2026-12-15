@@ -3,16 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Andy Sanchez | IT Technician & Infrastructure</title>
-  <meta name="description" content="Andy Sanchez is an IT Technician at a managed service provider who builds networks, servers, and web apps on his own time.">
-  <meta property="og:title" content="Andy Sanchez | IT Technician & Infrastructure">
-  <meta property="og:description" content="Networks, virtualization, Microsoft 365 and web projects. Open to new opportunities.">
+  <title>Andy Sanchez | Identity & Access Management</title>
+  <meta name="description" content="Andy Sanchez runs identity lifecycle, Conditional Access and MFA in Microsoft Entra ID across 30+ client environments at a managed service provider, and automates provisioning with PowerShell and Azure Functions.">
+  <meta property="og:title" content="Andy Sanchez | Identity & Access Management">
+  <meta property="og:description" content="Microsoft Entra ID, Conditional Access, MFA and identity automation across 30+ client environments. Open to new opportunities.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://jasanchez.net/">
   <meta property="og:image" content="https://jasanchez.net/photos/share.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#000000">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20fill%3D%22%236CABDD%22%2F%3E%3Cpath%20d%3D%22M8%208h16v16H8z%22%20fill%3D%22%23000%22%2F%3E%3C%2Fsvg%3E">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="brand/favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="canonical" href="https://jasanchez.net/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,17 +27,18 @@
   <header class="nav" id="top">
     <div class="wrap nav-inner">
       <a class="brand" href="#top" aria-label="Andy Sanchez, home">
-        <span class="brand-mark" aria-hidden="true">AS</span>
+        <img class="brand-mark" src="brand/mark.png" alt="" width="44" height="44">
         <span>Andy Sanchez</span>
       </a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
       <nav id="nav-links" class="nav-links" aria-label="Main">
         <div class="nav-center">
           <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#work">Work</a>
           <a href="#projects">Projects</a>
           <a href="#skills">Skills</a>
           <a href="#credentials">Credentials</a>
-          <a href="#faq">FAQ</a>
         </div>
         <div class="nav-right">
           <a class="nav-site" href="https://github.com/Jose-A-Sanchez" aria-label="GitHub profile: Jose-A-Sanchez"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a>
@@ -55,17 +58,17 @@
       </svg>
       <div class="hero__fade"></div>
       <div class="wrap">
-        <h1>Keeping Businesses<br>Online</h1>
+        <h1>Right People,<br>Right Access</h1>
         <div class="hero__foot">
           <p class="status"><span class="dot" aria-hidden="true"></span>Open to new opportunities</p>
           <div class="intro">
             <div class="intro__box">
               <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-              <strong>I keep small businesses online, and build the infrastructure behind them.</strong>
-              <p>I'm Andy, an IT Technician at a managed service provider supporting 23 client businesses. Off the clock I run a Proxmox homelab and build web apps for family businesses.</p>
+              <strong>I manage who can get into what, and automate the parts nobody should do by hand.</strong>
+              <p>I'm Andy, an IT Technician II at a managed service provider. I run identity lifecycle, Conditional Access and MFA in Microsoft Entra ID across 30+ client environments, and build the automations that keep it consistent.</p>
             </div>
             <div class="actions">
-              <a class="btn" href="#projects">View projects <span aria-hidden="true">&rarr;</span></a>
+              <a class="btn" href="#work">View my work <span aria-hidden="true">&rarr;</span></a>
               <a class="btn btn-ghost" href="resume.pdf">Download resume</a>
             </div>
           </div>
@@ -73,15 +76,15 @@
       </div>
     </section>
 
-    <!-- TOOLS -->
-    <section class="ruled" aria-label="Tools I use">
-      <ul class="tools">
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.928 1.825c-1.09.553-1.09.64-.07 1.78 5.655 6.295 7.004 7.782 7.107 7.782.139.017 7.971-8.542 8.058-8.801.034-.07-.208-.312-.519-.536-.415-.312-.864-.433-1.712-.467-1.59-.104-2.144.242-4.115 2.455-.899 1.003-1.66 1.833-1.66 1.833-.017 0-.76-.813-1.642-1.798S8.473 2.1 8.127 1.91c-.796-.45-2.421-.484-3.2-.086zM1.297 4.367C.45 4.695 0 5.007 0 5.248c0 .121 1.331 1.678 2.94 3.459 1.625 1.78 2.939 3.268 2.939 3.302 0 .035-1.331 1.522-2.94 3.303C1.314 17.11.017 18.683.035 18.822c.086.467 1.504 1.055 2.541 1.055 1.678-.018 2.058-.312 5.603-4.202 1.78-1.954 3.233-3.614 3.233-3.666 0-.069-1.435-1.694-3.199-3.63-2.3-2.508-3.423-3.632-3.96-3.874-.812-.398-2.126-.467-2.956-.138zm18.467.12c-.502.26-1.764 1.505-3.943 3.891-1.763 1.937-3.199 3.562-3.199 3.631 0 .07 1.453 1.712 3.234 3.666 3.544 3.89 3.925 4.184 5.602 4.202 1.038 0 2.455-.588 2.542-1.055.017-.156-1.28-1.712-2.905-3.493-1.608-1.78-2.94-3.285-2.94-3.32 0-.034 1.332-1.539 2.94-3.32C22.72 6.91 24.017 5.352 24 5.214c-.087-.45-1.366-.968-2.473-1.038-.795-.034-1.21.035-1.763.312zM7.954 16.973c-2.144 2.369-3.908 4.374-3.943 4.46-.034.07.208.312.52.537.414.311.864.432 1.711.467 1.574.103 2.161-.26 4.15-2.508.864-.968 1.608-1.78 1.625-1.78s.761.812 1.643 1.798c2.023 2.248 2.559 2.576 4.132 2.49.848-.035 1.297-.156 1.712-.467.311-.225.553-.467.519-.536-.087-.26-7.92-8.819-8.058-8.801-.069 0-1.867 1.954-4.011 4.34z"/></svg><span>Proxmox</span></li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.1627 0h-1.4882v1.4882h1.4882zm-5.2072 10.4226V7.4409l.0007.001h2.9755v2.9762h2.9756v.9433c0 1.0906-.0927 2.3827-.306 3.3973-.1194.5672-.3004 1.1308-.5127 1.672-.2175.5537-.468 1.0841-.7408 1.5595a11.6795 11.6795 0 0 1-1.2456 1.7762l-.0253.0294-.0417.0488c-.1148.1347-.2283.2679-.3531.398a11.7612 11.7612 0 0 1-.4494.4492c-1.9046 1.8343-4.3861 2.98-6.9808 3.243-.3122.032-.939.0652-1.2519.0652-.3139-.001-.9397-.0331-1.252-.0651-2.5946-.263-5.0761-1.4097-6.9806-3.243a11.75 11.75 0 0 1-.4495-.4494c-.131-.1356-.249-.2748-.3683-.4154l-.0006-.0004-.0512-.0603a11.6576 11.6576 0 0 1-1.2456-1.7762c-.2727-.4763-.5233-1.0058-.7408-1.5595-.2123-.5414-.3933-1.1048-.5128-1.6718C.1854 13.743.0927 12.452.0927 11.3616V.1864h5.9518v10.2362s0 .7847.0099 1.0415l.0022.0599v.0004c.0127.332.0247.6575.0594.9812.098.919.3014 1.7913.7203 2.5288.1213.213.2443.42.3915.616.8953 1.1939 2.2577 2.0901 3.9573 2.3398.2022.0294.6108.0552.8149.0552.204 0 .6125-.0258.8149-.0552 1.6996-.2497 3.062-1.146 3.9573-2.3398.148-.196.2701-.403.3914-.616.419-.7375.6224-1.6095.7204-2.5288.0346-.3243.047-.6503.0594-.9831l.0022-.0584c.0099-.2568.0099-1.0415.0099-1.0415zm.7427-8.19h2.2326v2.2319h2.9764v2.9764h-2.9764V4.4654h-2.2326V2.2328Z"/></svg><span>UniFi</span></li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.53 4.306v15.363q0 .807-.472 1.433-.472.627-1.253.85l-6.888 1.974q-.136.037-.29.055-.156.019-.293.019-.396 0-.72-.105-.321-.106-.656-.292l-4.505-2.544q-.248-.137-.391-.366-.143-.23-.143-.515 0-.434.304-.738.304-.305.739-.305h5.831V4.964l-4.38 1.563q-.533.187-.856.658-.322.472-.322 1.03v8.078q0 .496-.248.912-.25.416-.683.651l-2.072 1.13q-.286.148-.571.148-.497 0-.844-.347-.348-.347-.348-.844V6.563q0-.62.33-1.19.328-.571.874-.881L11.07.285q.248-.136.534-.21.285-.075.57-.075.211 0 .38.031.166.031.364.093l6.888 1.899q.384.11.7.329.317.217.547.52.23.305.353.67.125.367.125.764zm-1.588 15.363V4.306q0-.273-.16-.478-.163-.204-.423-.28l-3.388-.93q-.397-.111-.794-.23-.397-.117-.794-.216v19.68l4.976-1.427q.26-.074.422-.28.161-.204.161-.477z"/></svg><span>Microsoft 365</span></li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5088 16.8447c.1475-.5068.0908-.9707-.1553-1.3154-.2246-.3164-.6045-.499-1.0615-.5205l-8.6592-.1123a.1559.1559 0 0 1-.1333-.0713c-.0283-.042-.0351-.0986-.021-.1553.0278-.084.1123-.1484.2036-.1562l8.7359-.1123c1.0351-.0489 2.1601-.8868 2.5537-1.9136l.499-1.3013c.0215-.0561.0293-.1128.0147-.168-.5625-2.5463-2.835-4.4453-5.5499-4.4453-2.5039 0-4.6284 1.6177-5.3876 3.8614-.4927-.3658-1.1187-.5625-1.794-.499-1.2026.119-2.1665 1.083-2.2861 2.2856-.0283.31-.0069.6128.0635.894C1.5683 13.171 0 14.7754 0 16.752c0 .1748.0142.3515.0352.5273.0141.083.0844.1475.1689.1475h15.9814c.0909 0 .1758-.0645.2032-.1553l.12-.4268zm2.7568-5.5634c-.0771 0-.1611 0-.2383.0112-.0566 0-.1054.0415-.127.0976l-.3378 1.1744c-.1475.5068-.0918.9707.1543 1.3164.2256.3164.6055.498 1.0625.5195l1.8437.1133c.0557 0 .1055.0263.1329.0703.0283.043.0351.1074.0214.1562-.0283.084-.1132.1485-.204.1553l-1.921.1123c-1.041.0488-2.1582.8867-2.5527 1.914l-.1406.3585c-.0283.0713.0215.1416.0986.1416h6.5977c.0771 0 .1474-.0489.169-.126.1122-.4082.1757-.837.1757-1.2803 0-2.6025-2.125-4.727-4.7344-4.727"/></svg><span>Cloudflare</span></li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.983 11.078h2.119a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.119a.185.185 0 00-.185.185v1.888c0 .102.083.185.185.185m-2.954-5.43h2.118a.186.186 0 00.186-.186V3.574a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.185m0 2.716h2.118a.187.187 0 00.186-.186V6.29a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.887c0 .102.082.185.185.186m-2.93 0h2.12a.186.186 0 00.184-.186V6.29a.185.185 0 00-.185-.185H8.1a.185.185 0 00-.185.185v1.887c0 .102.083.185.185.186m-2.964 0h2.119a.186.186 0 00.185-.186V6.29a.185.185 0 00-.185-.185H5.136a.186.186 0 00-.186.185v1.887c0 .102.084.185.186.186m5.893 2.715h2.118a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.118a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.185m-2.93 0h2.12a.185.185 0 00.184-.185V9.006a.185.185 0 00-.184-.186h-2.12a.185.185 0 00-.184.185v1.888c0 .102.083.185.185.185m-2.964 0h2.119a.185.185 0 00.185-.185V9.006a.185.185 0 00-.184-.186h-2.12a.186.186 0 00-.186.186v1.887c0 .102.084.185.186.185m-2.92 0h2.12a.185.185 0 00.184-.185V9.006a.185.185 0 00-.184-.186h-2.12a.185.185 0 00-.184.185v1.888c0 .102.082.185.185.185M23.763 9.89c-.065-.051-.672-.51-1.954-.51-.338.001-.676.03-1.01.087-.248-1.7-1.653-2.53-1.716-2.566l-.344-.199-.226.327c-.284.438-.49.922-.612 1.43-.23.97-.09 1.882.403 2.661-.595.332-1.55.413-1.744.42H.751a.751.751 0 00-.75.748 11.376 11.376 0 00.692 4.062c.545 1.428 1.355 2.48 2.41 3.124 1.18.723 3.1 1.137 5.275 1.137.983.003 1.963-.086 2.93-.266a12.248 12.248 0 003.823-1.389c.98-.567 1.86-1.288 2.61-2.136 1.252-1.418 1.998-2.997 2.553-4.4h.221c1.372 0 2.215-.549 2.68-1.009.309-.293.55-.65.707-1.046l.098-.288Z"/></svg><span>Docker</span></li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.25.18l.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.77l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.17l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05-.05-1.23.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.18l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05zm-6.3 1.98l-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09zm13.09 3.95l.28.06.32.12.35.18.36.27.36.35.35.47.32.59.28.73.21.88.14 1.04.05 1.23-.06 1.23-.16 1.04-.24.86-.32.71-.36.57-.4.45-.42.33-.42.24-.4.16-.36.09-.32.05-.24.02-.16-.01h-8.22v.82h5.84l.01 2.76.02.36-.05.34-.11.31-.17.29-.25.25-.31.24-.38.2-.44.17-.51.15-.58.13-.64.09-.71.07-.77.04-.84.01-1.27-.04-1.07-.14-.9-.2-.73-.25-.59-.3-.45-.33-.34-.34-.25-.34-.16-.33-.1-.3-.04-.25-.02-.2.01-.13v-5.34l.05-.64.13-.54.21-.46.26-.38.3-.32.33-.24.35-.2.35-.14.33-.1.3-.06.26-.04.21-.02.13-.01h5.84l.69-.05.59-.14.5-.21.41-.28.33-.32.27-.35.2-.36.15-.36.1-.35.07-.32.04-.28.02-.21V6.07h2.09l.14.01zm-6.47 14.25l-.23.33-.08.41.08.41.23.33.33.23.41.08.41-.08.33-.23.23-.33.08-.41-.08-.41-.23-.33-.33-.23-.41-.08-.41.08z"/></svg><span>Python</span></li>
+    <!-- NUMBERS -->
+    <section class="ruled" aria-label="By the numbers">
+      <ul class="tools stats">
+        <li><b>30+</b><span>client environments</span></li>
+        <li><b>80+</b><span>employees auto-provisioned</span></li>
+        <li><b>580+</b><span>tickets in 12 months</span></li>
+        <li><b>70+</b><span>devices enrolled in Intune</span></li>
+        <li><b>20+</b><span>runbooks and KB articles</span></li>
+        <li><b>3,000+</b><span>reviews tallied automatically</span></li>
       </ul>
     </section>
 
@@ -90,17 +93,96 @@
       <div class="wrap two-col">
         <div>
           <p class="tag">[ About ]</p>
-          <h2>Two years on the help desk taught me that reliable beats clever.</h2>
+          <h2>Most problems I solve start with an account that has the wrong access.</h2>
         </div>
         <div class="prose">
-          <p>At Revive IT I'm one of five people supporting 23 businesses under managed service agreements. That means user tickets in the morning, a network issue after lunch, and a Microsoft 365 migration by the end of the week.</p>
-          <p>I earned my AAS from Kansas City Kansas Community College in 2025 and I'm working toward CompTIA A+. Most of what I know about networking, though, came from breaking and rebuilding my own lab.</p>
-          <p>When family needed a website or a scheduling system, I built it, hosted it, and still maintain it. I like owning a problem from the cable to the DNS record.</p>
+          <p>At Revive IT I own identity work for 30+ client businesses: creating and removing accounts, setting who can reach what, and keeping sign-in rules the same from one tenant to the next.</p>
+          <p>That includes making Conditional Access and MFA one baseline policy across our Microsoft 365 tenants, and investigating accounts Huntress flags as compromised. I trace the Entra sign-in logs, rotate credentials, re-register MFA, and watch for it to happen again.</p>
+          <p>When a task repeats, I automate it with PowerShell, Azure Functions, Power Automate and REST APIs. I earned my Associate in Science in Computer Engineering Technology from Kansas City Kansas Community College in 2025, and I'm working toward the Microsoft SC-300 Identity and Access Administrator certification.</p>
           <ul class="social">
-            <li><a href="https://www.linkedin.com/in/YOUR-HANDLE">LinkedIn</a></li>
+            <li><a href="https://www.linkedin.com/in/j-andysanchez/">LinkedIn</a></li>
             <li><a href="https://github.com/Jose-A-Sanchez">GitHub</a></li>
             <li><a href="mailto:hello@jasanchez.net">Email</a></li>
           </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section ruled" id="experience">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="tag">[ Experience ]</p>
+          <h2>Where I've worked</h2>
+        </div>
+        <ol class="jobs">
+          <li class="job">
+            <div class="job__head">
+              <h3>IT Technician II</h3>
+              <p>Revive IT, Manhattan, KS</p>
+              <p class="job__dates">January 2025 to present</p>
+            </div>
+            <div class="job__body">
+              <h4>Identity &amp; access management</h4>
+              <ul>
+                <li>Automated account provisioning for an 80+ employee client by connecting Paylocity HR to Microsoft Entra ID. Accounts, mailboxes and licenses are created with no manual handoff; deprovisioning is in final development.</li>
+                <li>Made Conditional Access and MFA a company-wide standard across managed Microsoft 365 tenants, replacing inconsistent per-client sign-in rules with one baseline policy.</li>
+                <li>Investigated and contained compromised identities flagged by Huntress: traced Entra sign-in logs, matched device IDs, rotated credentials, re-registered MFA, then monitored the accounts for recurrence.</li>
+                <li>Moved an 8-site food processing and retail company (80+ staff) from undocumented internal IT to managed services. Worked with six department heads to define permissions, documented access and licensing, provisioned SaaS and vendor accounts, and enrolled 70+ devices in Intune and Syncro RMM with scripted deployment.</li>
+              </ul>
+              <h4>Identity operations &amp; support</h4>
+              <ul>
+                <li>Resolved 580+ tickets across 30+ businesses in 12 months, including account, permission and MFA issues, and wrote 20+ knowledge base articles and runbooks.</li>
+                <li>Reconcile Microsoft 365 licenses monthly across managed tenants against Pax8 billing, and review SharePoint and department security groups, removing users from confidential sites to enforce least-privilege access.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="job">
+            <div class="job__head">
+              <h3>Device Technician Manager</h3>
+              <p>Mobile Revive, Manhattan, KS</p>
+              <p class="job__dates">October 2023 to January 2025</p>
+            </div>
+            <div class="job__body">
+              <ul>
+                <li>Ran daily operations of a device repair store, resolving an average of 35 complex hardware and software issues a week with a 94% customer satisfaction rating and 90% repeat business.</li>
+                <li>Trained and mentored 5 new technicians in diagnostics and repair while enforcing quality control standards, cutting repair errors by 25%.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section ruled" id="work">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="tag">[ Work ]</p>
+          <h2>Automation I've built for clients</h2>
+          <p class="sub">Built at Revive IT. Client names are left out.</p>
+        </div>
+        <div class="work">
+          <article class="work__item">
+            <h3>HR-to-Entra provisioning</h3>
+            <p>New hires entered in Paylocity get an Entra ID account, mailbox and licenses automatically for an 80+ employee client. No ticket, no manual handoff. Deprovisioning is in final development.</p>
+            <ul class="stack"><li>Entra ID</li><li>Paylocity API</li><li>PowerShell</li><li>Azure Functions</li></ul>
+          </article>
+          <article class="work__item">
+            <h3>Live sales dashboard</h3>
+            <p>Replaced manual ServiceTitan report pulls by every department manager at a plumbing and HVAC company with live stats on six key-secured office TVs, plus a manager portal for corrections.</p>
+            <ul class="stack"><li>ServiceTitan API</li><li>Azure Functions</li><li>Blob Storage</li></ul>
+          </article>
+          <article class="work__item">
+            <h3>Automated BSOD triage</h3>
+            <p>A blue-screen alert in Syncro RMM now runs the crash dump through WinDbg with AI-assisted triage and lands in the ticket, removing five manual steps per incident.</p>
+            <ul class="stack"><li>Syncro RMM</li><li>Azure Functions</li><li>WinDbg</li></ul>
+          </article>
+          <article class="work__item">
+            <h3>Cloud fax and reviews leaderboard</h3>
+            <p>Automations sold to clients: a cloud fax system in daily use that replaced a paid subscription, and a Google Reviews leaderboard that ended manual bonus tallying across 3,000+ reviews.</p>
+            <ul class="stack"><li>Telnyx</li><li>Power Automate</li><li>REST APIs</li></ul>
+          </article>
         </div>
       </div>
     </section>
@@ -109,8 +191,8 @@
     <section class="section ruled" id="projects">
       <div class="wrap">
         <div class="section-head">
-          <p class="tag">[ Projects ]</p>
-          <h2>Things I've built and still run</h2>
+          <p class="tag">[ Side projects ]</p>
+          <h2>Things I build on my own time</h2>
           <p class="sub">Each one is live or in daily use. Click through for the problem, the build, and what I'd change.</p>
         </div>
 
@@ -188,28 +270,16 @@
         </div>
         <div class="skills">
           <div class="skill">
-            <h3>Networking</h3>
-            <p>UniFi gateways, switches and access points. VLAN segmentation, DNS, DHCP, and troubleshooting connectivity for client sites.</p>
+            <h3>Identity &amp; access</h3>
+            <p>Microsoft Entra ID, Active Directory, Conditional Access, multifactor authentication, Intune, identity lifecycle, security groups, licensing.</p>
           </div>
           <div class="skill">
-            <h3>Virtualization & containers</h3>
-            <p>Proxmox VE, LXC containers, Docker, and hardware passthrough for media and video workloads.</p>
+            <h3>Automation</h3>
+            <p>PowerShell, Azure Functions, Power Automate, REST APIs, Blob Storage, AI-assisted development.</p>
           </div>
           <div class="skill">
-            <h3>Microsoft 365</h3>
-            <p>Exchange Online mailboxes, user onboarding and offboarding, licensing, and day-to-day admin for small businesses.</p>
-          </div>
-          <div class="skill">
-            <h3>Cloud & web</h3>
-            <p>Cloudflare DNS, WAF and Workers, Firebase, GitHub Pages, and plain HTML/CSS/JavaScript.</p>
-          </div>
-          <div class="skill">
-            <h3>Scripting</h3>
-            <p>Python and Flask for small services and automation, managed with Git and VS Code.</p>
-          </div>
-          <div class="skill">
-            <h3>End-user support</h3>
-            <p>Help desk tickets across 23 businesses, hardware repair, and explaining fixes in plain language.</p>
+            <h3>Systems &amp; security</h3>
+            <p>Huntress identity threat detection, Syncro RMM, Microsoft 365.</p>
           </div>
         </div>
       </div>
@@ -224,24 +294,25 @@
         </div>
         <div class="creds">
           <div class="cred">
-            <h3>Associate of Applied Science</h3>
+            <h3>Identity and Access Administrator Associate (SC-300)</h3>
+            <dl>
+              <div><dt>Issuer</dt><dd>Microsoft</dd></div>
+              <div><dt>Status</dt><dd class="pending">Expected January 2027</dd></div>
+            </dl>
+          </div>
+          <div class="cred">
+            <h3>Azure Fundamentals (AZ-900)</h3>
+            <dl>
+              <div><dt>Issuer</dt><dd>Microsoft</dd></div>
+              <div><dt>Earned</dt><dd>December 2026</dd></div>
+            </dl>
+          </div>
+          <div class="cred">
+            <h3>Associate in Science, Computer Engineering Technology</h3>
             <dl>
               <div><dt>School</dt><dd>Kansas City Kansas Community College</dd></div>
+              <div><dt>Honors</dt><dd>Cum Laude</dd></div>
               <div><dt>Year</dt><dd>2025</dd></div>
-            </dl>
-          </div>
-          <div class="cred">
-            <h3>CompTIA A+</h3>
-            <dl>
-              <div><dt>Issuer</dt><dd>CompTIA</dd></div>
-              <div><dt>Status</dt><dd class="pending">In progress</dd></div>
-            </dl>
-          </div>
-          <div class="cred">
-            <h3>IT Technician II</h3>
-            <dl>
-              <div><dt>Company</dt><dd>Revive IT</dd></div>
-              <div><dt>Since</dt><dd>2024</dd></div>
             </dl>
           </div>
         </div>
@@ -259,15 +330,15 @@
         <div class="faq">
           <details open>
             <summary>What kind of role are you looking for?</summary>
-            <p>Systems or network administration, or a senior support role with a path into infrastructure. I want to spend more of my week on servers and networks than on password resets.</p>
+            <p>Identity and access management: an identity administrator, IAM analyst or IAM engineer role, working mainly in Microsoft Entra ID and Microsoft 365.</p>
           </details>
           <details open>
             <summary>Where are you located? Are you open to remote work?</summary>
-            <p>I'm in northeastern Kansas, about an hour from Kansas City. I'm open to on-site work in the KC area, hybrid, or remote.</p>
+            <p>I'm in Manhattan, Kansas. I'm open to on-site, hybrid, or remote work.</p>
           </details>
           <details open>
             <summary>What's your MSP experience like?</summary>
-            <p>I support 23 small and mid-size businesses on a five-person team, so I handle everything from desktop support to network changes and Microsoft 365 administration.</p>
+            <p>I support 30+ businesses on a small team. In the last 12 months I resolved 580+ tickets, many of them account, permission and MFA issues, and I handle onboarding new clients, identity incidents and the automation work.</p>
           </details>
           <details open>
             <summary>When could you start?</summary>
@@ -299,11 +370,11 @@
 
   <footer class="footer ruled">
     <div class="wrap footer-inner">
-      <p>Andy Sanchez, IT Technician in Kansas.</p>
+      <p>Andy Sanchez, identity and access management, Kansas.</p>
       <nav aria-label="Footer">
         <a href="resume.pdf">Resume</a>
         <a href="https://github.com/Jose-A-Sanchez">GitHub</a>
-        <a href="https://www.linkedin.com/in/YOUR-HANDLE">LinkedIn</a>
+        <a href="https://www.linkedin.com/in/j-andysanchez/">LinkedIn</a>
       </nav>
       <p class="muted">&copy; <span id="year">2026</span> Andy Sanchez</p>
     </div>
