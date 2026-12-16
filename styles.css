@@ -307,9 +307,6 @@ b { font-variant-numeric: tabular-nums; }
 .footer nav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--mist); text-decoration: none; transition: color .2s; }
 .footer nav a:hover { color: var(--sky); }
 .footer-inner > .muted { justify-self: end; }
-.credit { grid-column: 1 / -1; color: var(--mist); font-size: 13px; }
-.credit a { color: var(--mist); }
-.credit a:hover { color: var(--sky); }
 
 /* ---------- Case studies ---------- */
 /* A slim version of the hero fade, no grain, no shapes */

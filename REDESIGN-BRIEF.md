@@ -55,12 +55,12 @@ Take the reference's look, not its sections. The reference is a design-agency te
 - Fact line directly under it, with a static sky dot: "Andy Sanchez · Identity & access, Microsoft Entra ID · Manhattan, KS · On-site, hybrid or remote".
 - One sentence of intro (existing copy).
 - Buttons: "View my work" (solid) and "Resume (PDF)" (outline).
-- 3–4 identity stats visible without scrolling at 1440×900: 30+ client environments, 80+ employees auto-provisioned, 580+ tickets in 12 months, 70+ devices in Intune. Drop "3,000+ reviews" from the strip (F13). Align the strip with the content column.
+- 3–4 identity stats visible without scrolling at 1440×900: 30+ client environments, 80+ employee client on automated provisioning, 580+ tickets in 12 months, 70+ devices in Intune. Drop "3,000+ reviews" from the strip (F13). Align the strip with the content column.
 
 **Signature identity visual (F12):** directly below the hero, one labelled access-decision diagram in the wire-and-node style of the homelab VLAN diagram: User → Security group → Conditional Access (MFA required, compliant device) → App: access granted. Inline SVG, sky lines on black, labels in real words. Give it its own mobile layout (vertical), not a crop.
 
 **Work (F11, F24, Marcus persona):** each client automation becomes a full-width row:
-- left: the outcome number or result in large type (e.g. "80+ employees"),
+- left: the outcome number or result in large type (e.g. "80+" with "employee client, new-hire accounts with no handoff"),
 - middle: a trigger → system → outcome strip in the same wire-and-node style (Paylocity new hire → Azure Function → Entra user, mailbox, license),
 - right: the stack in small text.
 Split the cloud fax and the reviews leaderboard into separate rows. Explain each vendor name the first time it appears (F14): Paylocity (HR system), Huntress (identity threat detection), Syncro (remote monitoring), Pax8 (Microsoft license distributor), ServiceTitan (field service software).
@@ -77,8 +77,7 @@ Split the cloud fax and the reviews leaderboard into separate rows. Explain each
 
 **Nav (F3, F18, F19, F23):** at most five links: Work, Experience, Projects, FAQ, Contact. "Resume (PDF)" is the one outlined button. GitHub and LinkedIn move to the footer and contact block. On mobile the menu toggle is an outline button, not solid.
 
-**Footer:** add "Design inspired by PORTFOLIO–GO™ by 3day.studio, CC BY 4.0" with a link to the Figma Community file:
-https://www.figma.com/community/file/1492612133091338248
+**Footer:** no third-party design credit. Nothing from the reference file is copied, so none is needed.
 
 **Case study pages:** same visual system (nav, type, palette, footer). No gradient hero on them; a slim version of the hero fade at most.
 
