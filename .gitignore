@@ -4,3 +4,8 @@ desktop.ini
 *.tmp
 .taste-skill/
 .claude/
+.playwright/
+.playwright-cli/
+.impeccable/config.local.json
+.agents/
+node_modules/

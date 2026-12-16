@@ -69,7 +69,7 @@
             </div>
             <div class="actions">
               <a class="btn" href="#work">View my work <span aria-hidden="true">&rarr;</span></a>
-              <a class="btn btn-ghost" href="resume.pdf">Download resume</a>
+              <a class="btn btn-ghost" href="resume.pdf" target="_blank" rel="noopener">Resume (PDF)<span class="sr-only">, opens in a new tab</span></a>
             </div>
           </div>
         </div>
@@ -233,7 +233,7 @@
           <article class="project">
             <div class="project__visual"><div class="browser">
   <div class="browser__bar">sancheztruckservices.com</div>
-  <div class="browser__view"><img src="photos/truck-site.webp" alt="Sanchez Truck Services sign-in screen, with Schedule, My Jobs, Pay, Info and Owner tabs" width="1440" height="900" loading="lazy" decoding="async"></div>
+  <div class="browser__view"><img src="photos/truck-site.webp" alt="Sanchez Truck Services sign-in screen, with Schedule, My Jobs, Pay, Info and Owner tabs" width="900" height="620" loading="lazy" decoding="async"></div>
 </div></div>
             <div class="project-body">
               <h3>Sanchez Truck Services</h3>
@@ -294,17 +294,17 @@
         </div>
         <div class="creds">
           <div class="cred">
-            <h3>Identity and Access Administrator Associate (SC-300)</h3>
-            <dl>
-              <div><dt>Issuer</dt><dd>Microsoft</dd></div>
-              <div><dt>Status</dt><dd class="pending">Expected January 2027</dd></div>
-            </dl>
-          </div>
-          <div class="cred">
             <h3>Azure Fundamentals (AZ-900)</h3>
             <dl>
               <div><dt>Issuer</dt><dd>Microsoft</dd></div>
               <div><dt>Earned</dt><dd>December 2026</dd></div>
+            </dl>
+          </div>
+          <div class="cred">
+            <h3>Identity and Access Administrator Associate (SC-300)</h3>
+            <dl>
+              <div><dt>Issuer</dt><dd>Microsoft</dd></div>
+              <div><dt>Status</dt><dd class="pending">Expected January 2027</dd></div>
             </dl>
           </div>
           <div class="cred">
@@ -332,15 +332,15 @@
             <summary>What kind of role are you looking for?</summary>
             <p>Identity and access management: an identity administrator, IAM analyst or IAM engineer role, working mainly in Microsoft Entra ID and Microsoft 365.</p>
           </details>
-          <details open>
+          <details>
             <summary>Where are you located? Are you open to remote work?</summary>
             <p>I'm in Manhattan, Kansas. I'm open to on-site, hybrid, or remote work.</p>
           </details>
-          <details open>
+          <details>
             <summary>What's your MSP experience like?</summary>
             <p>I support 30+ businesses on a small team. In the last 12 months I resolved 580+ tickets, many of them account, permission and MFA issues, and I handle onboarding new clients, identity incidents and the automation work.</p>
           </details>
-          <details open>
+          <details>
             <summary>When could you start?</summary>
             <p>Typically two weeks after an offer, so I can hand off my current clients properly.</p>
           </details>
@@ -356,14 +356,37 @@
           <h2>Let's talk about your team.</h2>
           <p class="sub">I usually reply within a day. You can also reach me at <a href="mailto:hello@jasanchez.net">hello@jasanchez.net</a>.</p>
         </div>
-        <form class="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-          <label>Name<input name="name" autocomplete="name" required></label>
-          <label>Email<input name="email" type="email" autocomplete="email" required></label>
-          <label><span>Company <span class="muted">(optional)</span></span><input name="company" autocomplete="organization"></label>
-          <label>Message<textarea name="message" rows="5" required></textarea></label>
-          <button class="btn" type="submit">Send message</button>
-          <p class="form-status" role="status" aria-live="polite"></p>
-        </form>
+        <div class="contact-main">
+          <ul class="contact-links">
+            <li><a href="mailto:hello@jasanchez.net">hello@jasanchez.net</a></li>
+            <li><a href="https://www.linkedin.com/in/j-andysanchez/">LinkedIn</a></li>
+            <li><a href="resume.pdf" target="_blank" rel="noopener">Resume (PDF)<span class="sr-only">, opens in a new tab</span></a></li>
+          </ul>
+          <!-- Contact form. It stays hidden until a Formspree form ID is pasted into data-formspree-id below. -->
+          <form class="form" data-formspree-id="" method="POST" novalidate hidden>
+            <div class="field">
+              <label for="f-name">Name</label>
+              <input id="f-name" name="name" autocomplete="name" required aria-describedby="f-name-err">
+              <p class="field-error" id="f-name-err"></p>
+            </div>
+            <div class="field">
+              <label for="f-email">Email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="f-email-err">
+              <p class="field-error" id="f-email-err"></p>
+            </div>
+            <div class="field">
+              <label for="f-company">Company <span class="muted">(optional)</span></label>
+              <input id="f-company" name="company" autocomplete="organization">
+            </div>
+            <div class="field">
+              <label for="f-message">Message</label>
+              <textarea id="f-message" name="message" rows="5" required aria-describedby="f-message-err"></textarea>
+              <p class="field-error" id="f-message-err"></p>
+            </div>
+            <button class="btn" type="submit">Send message</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
       </div>
     </section>
   </main>
@@ -372,7 +395,7 @@
     <div class="wrap footer-inner">
       <p>Andy Sanchez, identity and access management, Kansas.</p>
       <nav aria-label="Footer">
-        <a href="resume.pdf">Resume</a>
+        <a href="resume.pdf" target="_blank" rel="noopener">Resume (PDF)<span class="sr-only">, opens in a new tab</span></a>
         <a href="https://github.com/Jose-A-Sanchez">GitHub</a>
         <a href="https://www.linkedin.com/in/j-andysanchez/">LinkedIn</a>
       </nav>

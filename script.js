@@ -7,8 +7,11 @@ if (yearEl) yearEl.textContent = new Date().getFullYear();
 // Mobile menu
 const toggle = document.querySelector('.nav-toggle');
 const links = document.getElementById('nav-links');
+// While the menu covers the page, keyboard and screen reader focus stay inside it
+const behindMenu = document.querySelectorAll('main, footer');
 const setMenu = (open) => {
   links.classList.toggle('open', open);
+  behindMenu.forEach((el) => { el.inert = open; });
   toggle.setAttribute('aria-expanded', open);
   toggle.textContent = open ? 'Close' : 'Menu';
   document.body.style.overflow = open ? 'hidden' : '';
@@ -39,26 +42,83 @@ if (navLinks.length && 'IntersectionObserver' in window) {
   byId.forEach((_, id) => { const s = document.getElementById(id); if (s) spy.observe(s); });
 }
 
-// Contact form: send via Formspree without leaving the page
-const form = document.querySelector('.form');
-const status = document.querySelector('.form-status');
-if (form) form.addEventListener('submit', async (e) => {
-  e.preventDefault();
-  if (form.action.includes('YOUR_FORM_ID')) {
-    status.textContent = 'Form not connected yet. Add your Formspree ID to index.html.';
-    return;
-  }
-  status.textContent = 'Sending…';
-  try {
-    const res = await fetch(form.action, {
-      method: 'POST',
-      body: new FormData(form),
-      headers: { Accept: 'application/json' }
+// Contact form: shown only once a Formspree ID is set in data-formspree-id (index.html).
+// Until then visitors see the email, LinkedIn and resume links instead.
+const form = document.querySelector('.form[data-formspree-id]');
+const formId = form ? form.dataset.formspreeId.trim() : '';
+if (form && formId) {
+  form.action = `https://formspree.io/f/${encodeURIComponent(formId)}`;
+  form.hidden = false;
+
+  const status = form.querySelector('.form-status');
+  const button = form.querySelector('button[type="submit"]');
+  const buttonLabel = button.textContent;
+  const messages = {
+    name: 'Enter your name.',
+    email: 'Enter your email address.',
+    emailFormat: 'Enter an email address like name@company.com.',
+    message: 'Write a short message.'
+  };
+
+  const fieldError = (input) => document.getElementById(`${input.id}-err`);
+  const showError = (input, text) => {
+    input.setAttribute('aria-invalid', 'true');
+    fieldError(input).textContent = text;
+  };
+  const clearError = (input) => {
+    input.removeAttribute('aria-invalid');
+    const err = fieldError(input);
+    if (err) err.textContent = '';
+  };
+  const validate = () => {
+    let firstInvalid = null;
+    form.querySelectorAll('[required]').forEach((input) => {
+      clearError(input);
+      if (input.validity.valid) return;
+      const text = input.validity.typeMismatch ? messages.emailFormat : messages[input.name];
+      showError(input, text);
+      firstInvalid = firstInvalid || input;
     });
-    if (!res.ok) throw new Error();
-    form.reset();
-    status.textContent = "Message sent. I'll get back to you within a day.";
-  } catch {
-    status.textContent = "Message didn't send. Check your connection or email me directly.";
-  }
-});
+    return firstInvalid;
+  };
+  form.addEventListener('input', (e) => {
+    if (e.target.getAttribute('aria-invalid') === 'true' && e.target.validity.valid) clearError(e.target);
+  });
+
+  const setStatus = (text, withEmail) => {
+    status.textContent = text;
+    if (withEmail) {
+      const a = document.createElement('a');
+      a.href = 'mailto:hello@jasanchez.net';
+      a.textContent = 'hello@jasanchez.net';
+      status.append(' ', a, '.');
+    }
+  };
+  const setSending = (sending) => {
+    button.disabled = sending;
+    form.setAttribute('aria-busy', String(sending));
+    button.textContent = sending ? 'Sending…' : buttonLabel;
+  };
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const firstInvalid = validate();
+    if (firstInvalid) { firstInvalid.focus(); return; }
+    setStatus('');
+    setSending(true);
+    try {
+      const res = await fetch(form.action, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { Accept: 'application/json' }
+      });
+      if (!res.ok) throw new Error();
+      form.reset();
+      setStatus("Message sent. I'll get back to you within a day.");
+    } catch {
+      setStatus("Message didn't send. Check your connection, or email me at", true);
+    } finally {
+      setSending(false);
+    }
+  });
+}

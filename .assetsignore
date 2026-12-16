@@ -3,6 +3,13 @@
 .assetsignore
 wrangler.jsonc
 README.md
+PRODUCT.md
+DESIGN.md
+REDESIGN-BRIEF.md
 node_modules
 .claude
 .taste-skill
+.playwright
+.playwright-cli
+.impeccable
+.agents
