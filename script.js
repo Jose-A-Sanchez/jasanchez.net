@@ -24,6 +24,28 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape' && links.classList.contains('open')) { setMenu(false); toggle.focus(); }
 });
 
+// Nav: clear over the hero, solid black once the page scrolls
+const nav = document.querySelector('.nav');
+const setScrolled = () => nav.classList.toggle('is-scrolled', window.scrollY > 8);
+setScrolled();
+window.addEventListener('scroll', setScrolled, { passive: true });
+
+// Access diagram: trace the path once when it scrolls into view
+const access = document.querySelector('.access');
+if (access) {
+  if ('IntersectionObserver' in window) {
+    const drawOnce = new IntersectionObserver((entries) => {
+      if (entries.some((e) => e.isIntersecting)) {
+        access.classList.add('is-drawn');
+        drawOnce.disconnect();
+      }
+    }, { threshold: 0.35 });
+    drawOnce.observe(access);
+  } else {
+    access.classList.add('is-drawn');
+  }
+}
+
 // Nav: the section on screen shows as the active link
 const navLinks = [...document.querySelectorAll('.nav-center a[href^="#"]')];
 if (navLinks.length && 'IntersectionObserver' in window) {
@@ -39,6 +61,14 @@ if (navLinks.length && 'IntersectionObserver' in window) {
       }
     });
   }, { rootMargin: '-45% 0px -50% 0px' });
+  // The last section can be too short to reach the middle band: mark it once the page bottoms out
+  const last = navLinks[navLinks.length - 1];
+  window.addEventListener('scroll', () => {
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+      navLinks.forEach((a) => a.removeAttribute('aria-current'));
+      last.setAttribute('aria-current', 'true');
+    }
+  }, { passive: true });
   byId.forEach((_, id) => { const s = document.getElementById(id); if (s) spy.observe(s); });
 }
 

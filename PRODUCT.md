@@ -53,10 +53,10 @@ Positioning line in use: "Right People, Right Access."
 
 ## Evidence on Hand
 
-- Metrics in use: 30+ client environments, 80+ employees auto-provisioned, 580+ tickets in 12 months, 70+ devices enrolled in Intune, 20+ runbooks and KB articles, 3,000+ reviews tallied automatically; at Mobile Revive: 35 issues a week, 94% customer satisfaction, 90% repeat business, 5 technicians trained, 25% fewer repair errors.
+- Metrics in use: 30+ client environments, an 80+ employee client on automated HR-to-Entra provisioning (new hires only; never say 80 accounts were provisioned), 580+ tickets in 12 months, 70+ devices enrolled in Intune, 20+ runbooks and KB articles, 3,000+ reviews tallied automatically; at Mobile Revive: 35 issues a week, 94% customer satisfaction, 90% repeat business, 5 technicians trained, 25% fewer repair errors.
 - Experience: IT Technician II, Revive IT (Jan 2025 to present); Device Technician Manager, Mobile Revive (Oct 2023 to Jan 2025).
 - Credentials: AZ-900 (earned Dec 2026); SC-300 (expected Jan 2027); A.S. Computer Engineering Technology, Kansas City Kansas Community College, Cum Laude, 2025.
-- Resume: `resume.pdf` (identity-focused resume, December 2026).
+- Resume: `resume.pdf` is the public web version: no phone number, and hello@jasanchez.net instead of the personal email. The full version stays out of the repo and is sent directly with applications. `_headers` marks the PDF noindex.
 - Screenshots: `photos/zactex-site.webp`, `photos/zactex-phone.webp`, `photos/truck-site.webp`; share image `photos/share.jpg`.
 - Live projects: zactexllc.com, sancheztruckservices.com.
 - Absent, never fabricate: testimonials, references, client logos, client names for Revive IT work, screenshots of client automations.

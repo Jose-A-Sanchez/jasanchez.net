@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "title": "Design System: Andy Sanchez, Identity & Access",
+  "extensions": {
+    "colorMeta": {
+      "black": { "role": "neutral", "displayName": "Black", "canonical": "#000000", "tonalRamp": ["#0B0B0B", "#242424", "#404040", "#5D5D5D", "#7D7D7D", "#9E9E9E", "#C4C4C4", "#EEEEEE"] },
+      "navy": { "role": "secondary", "displayName": "Navy", "canonical": "#020F1F", "tonalRamp": ["#050C14", "#1A2531", "#334150", "#4E5F72", "#6D7F94", "#8FA0B3", "#B7C6D6", "#E4F0FE"] },
+      "deep": { "role": "secondary", "displayName": "Deep", "canonical": "#0B3A6E", "tonalRamp": ["#000A22", "#082445", "#1E406A", "#365F92", "#547FB6", "#7AA1D3", "#A5C7F3", "#D5F1FF"] },
+      "ocean": { "role": "secondary", "displayName": "Ocean", "canonical": "#1E6FB8", "tonalRamp": ["#000929", "#00244F", "#004177", "#1560A1", "#3881C8", "#65A3E3", "#95C9FF", "#C9F3FF"] },
+      "sky": { "role": "primary", "displayName": "Sky", "canonical": "#6CABDD", "tonalRamp": ["#000C20", "#002641", "#124366", "#29628D", "#4883B1", "#71A4CE", "#9ECAEE", "#D0F4FF"] },
+      "foam": { "role": "neutral", "displayName": "Foam", "canonical": "#EAF4FB", "tonalRamp": ["#080C0E", "#202528", "#3A4145", "#575F64", "#767F85", "#98A0A5", "#BEC5CA", "#EAEFF3"] },
+      "mist": { "role": "neutral", "displayName": "Mist", "canonical": "#93A6B8", "tonalRamp": ["#050C13", "#1B252F", "#34414E", "#50606F", "#6E8090", "#91A1AF", "#B8C6D3", "#E5F0FB"] },
+      "edge": { "role": "neutral", "displayName": "Edge", "canonical": "#4F6478", "tonalRamp": ["#040C14", "#192531", "#324250", "#4D6072", "#6B8094", "#8EA1B3", "#B6C6D6", "#E3F0FE"] },
+      "line": { "role": "neutral", "displayName": "Line", "canonical": "#1C2733", "tonalRamp": ["#070C11", "#1D252D", "#37414B", "#535F6C", "#727F8D", "#94A0AD", "#BBC5D0", "#E7EFF9"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "The hero h1 only, uppercase, two lines with the second pushed right." },
+      "display-accent": { "displayName": "Display accent", "purpose": "One light italic lowercase word inside the hero h1. Not reused." },
+      "closer": { "displayName": "Closer", "purpose": "The contact sign-off with an inline sky dot." },
+      "headline": { "displayName": "Headline", "purpose": "Section h2s, uppercase and balanced." },
+      "case-title": { "displayName": "Case title", "purpose": "Case-study h1, uppercase." },
+      "numeral": { "displayName": "Numeral", "purpose": "Automation result figures; the hero stat strip uses a smaller step." },
+      "title": { "displayName": "Title", "purpose": "h3s; project and job titles step up and go uppercase." },
+      "lede": { "displayName": "Lede", "purpose": "First paragraph of About and of each case study." },
+      "body": { "displayName": "Body", "purpose": "Prose at 62 to 66ch, mostly in mist." },
+      "label": { "displayName": "Label", "purpose": "Uppercase supporting text: fact line, dates, keys, column titles, stacks, nav links." },
+      "button": { "displayName": "Button", "purpose": "Button and menu-toggle labels." }
+    },
+    "shadows": [],
+    "motion": [
+      { "name": "ease", "value": "cubic-bezier(.16, 1, .3, 1)", "purpose": "The one easing curve: arrow nudges, FAQ toggle, access-diagram draw." },
+      { "name": "color", "value": ".2s", "purpose": "Hover color and border changes on links, buttons and rows." },
+      { "name": "nav", "value": ".3s", "purpose": "Nav background and border once scrolled; FAQ plus to minus." },
+      { "name": "arrow", "value": ".4s var(--ease)", "purpose": "Arrow nudge: 3px on buttons, 4px on project rows." },
+      { "name": "access-draw", "value": "wires .7s, nodes .6s, delays .5s/.8s/1.2s/1.6s/2s", "purpose": "The page's one motion moment: the access path traced once on scroll into view. Shown statically with reduced motion or without JS." }
+    ],
+    "breakpoints": [
+      { "name": "nav-collapse", "value": "1100px" },
+      { "name": "stack", "value": "1023px" },
+      { "name": "auto-stack", "value": "760px" },
+      { "name": "mobile", "value": "639px" },
+      { "name": "flow-container", "value": "700px (container query)" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one solid action per viewport: sky pill, black uppercase label, optional arrow.",
+      "html": "<a class=\"ds-btn\" href=\"#\">View my work <svg class=\"ds-arrow\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M2 8h11M9 4l4 4-4 4\"/></svg></a>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 14px; min-height: 52px; padding: 0 26px; background: #6CABDD; color: #000; border: 1px solid #6CABDD; border-radius: 999px; font: 600 13px/1 'Inter Tight', system-ui, sans-serif; letter-spacing: .1em; text-transform: uppercase; text-decoration: none; cursor: pointer; transition: background-color .2s, color .2s, border-color .2s; } .ds-btn:hover { background: #EAF4FB; border-color: #EAF4FB; color: #000; } .ds-btn:hover .ds-arrow { transform: translateX(3px); } .ds-btn:focus-visible { outline: 2px solid #6CABDD; outline-offset: 3px; } .ds-btn:active { background: #EAF4FB; } .ds-arrow { width: 16px; height: 16px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.5; transition: transform .4s cubic-bezier(.16, 1, .3, 1); }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Secondary action: transparent pill with an edge border; small size in the nav.",
+      "html": "<a class=\"ds-btn-ghost\" href=\"#\">Resume (PDF)</a>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 26px; background: transparent; color: #EAF4FB; border: 1px solid #4F6478; border-radius: 999px; font: 600 13px/1 'Inter Tight', system-ui, sans-serif; letter-spacing: .1em; text-transform: uppercase; text-decoration: none; cursor: pointer; transition: color .2s, border-color .2s; } .ds-btn-ghost:hover { border-color: #6CABDD; color: #6CABDD; } .ds-btn-ghost:focus-visible { outline: 2px solid #6CABDD; outline-offset: 3px; } .ds-btn-ghost:active { border-color: #6CABDD; color: #6CABDD; }"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Square black field with an edge border, sky caret and sky focus.",
+      "html": "<div class=\"ds-field\"><label class=\"ds-label\" for=\"ds-email\">Email</label><input class=\"ds-input\" id=\"ds-email\" type=\"email\"></div>",
+      "css": ".ds-field { display: grid; gap: 8px; background: #000; padding: 16px; } .ds-label { color: #EAF4FB; font: 500 14px/1.4 'Inter Tight', system-ui, sans-serif; } .ds-input { width: 100%; min-height: 48px; padding: 12px 16px; font: 400 16px/1.5 'Inter Tight', system-ui, sans-serif; color: #EAF4FB; background: #000; border: 1px solid #4F6478; border-radius: 0; caret-color: #6CABDD; } .ds-input:hover { border-color: #93A6B8; } .ds-input:focus, .ds-input:focus-visible { outline: 2px solid #6CABDD; outline-offset: 0; border-color: #6CABDD; } .ds-input:active { border-color: #6CABDD; } .ds-input[aria-invalid=\"true\"] { border-color: #6CABDD; }"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "description": "Brand left, centered uppercase links, small ghost button right; links turn sky on hover and when current.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-brand\" href=\"#\">Andy Sanchez</a><div class=\"ds-nav-center\"><a href=\"#\" aria-current=\"true\">About</a><a href=\"#\">Work</a><a href=\"#\">Contact</a></div><a class=\"ds-nav-btn\" href=\"#\">Resume (PDF)</a></nav>",
+      "css": ".ds-nav { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 24px; height: 76px; padding: 0 24px; background: #000; border-bottom: 1px solid #1C2733; font-family: 'Inter Tight', system-ui, sans-serif; } .ds-brand { justify-self: start; color: #EAF4FB; text-decoration: none; font-size: 14px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; } .ds-nav-center { display: flex; gap: 36px; } .ds-nav-center a { display: inline-flex; align-items: center; min-height: 44px; color: #EAF4FB; text-decoration: none; font-size: 12px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; transition: color .2s; } .ds-nav-center a:hover, .ds-nav-center a[aria-current] { color: #6CABDD; } .ds-nav a:focus-visible { outline: 2px solid #6CABDD; outline-offset: 3px; } .ds-nav-center a:active { color: #6CABDD; } .ds-nav-btn { justify-self: end; display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; color: #EAF4FB; border: 1px solid #4F6478; border-radius: 999px; font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; text-decoration: none; } .ds-nav-btn:hover { border-color: #6CABDD; color: #6CABDD; }"
+    },
+    {
+      "name": "Divider Rows",
+      "kind": "custom",
+      "description": "Signature list form: full-width rows separated by 1px line rules, no backgrounds; a row can be one whole link.",
+      "html": "<ul class=\"ds-rows\"><li><a class=\"ds-row\" href=\"#\"><span class=\"ds-row-k\">Email</span><span class=\"ds-row-v\">hello@jasanchez.net</span></a></li><li><a class=\"ds-row\" href=\"#\"><span class=\"ds-row-k\">LinkedIn</span><span class=\"ds-row-v\">j-andysanchez</span></a></li></ul>",
+      "css": ".ds-rows { margin: 0; padding: 0; list-style: none; background: #000; border-top: 1px solid #1C2733; font-family: 'Inter Tight', system-ui, sans-serif; } .ds-rows li { border-bottom: 1px solid #1C2733; } .ds-row { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 24px; padding: 22px 0; color: #EAF4FB; text-decoration: none; transition: color .2s; } .ds-row:hover, .ds-row:active { color: #6CABDD; } .ds-row:focus-visible { outline: 2px solid #6CABDD; outline-offset: 3px; } .ds-row-k { color: #93A6B8; font-size: 12px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; } .ds-row-v { font-size: 28px; font-weight: 600; letter-spacing: -.025em; }"
+    },
+    {
+      "name": "Flow Strip",
+      "kind": "custom",
+      "refersTo": "flow-node",
+      "description": "Signature trigger to system to outcome strip: square edge nodes joined by sky wires and arrowheads; the outcome is the sky key node.",
+      "html": "<ol class=\"ds-flow\"><li>New hire in HR system</li><li>Provisioning script</li><li class=\"ds-key\">Entra ID account ready</li></ol>",
+      "css": ".ds-flow { display: flex; flex-wrap: wrap; align-items: center; row-gap: 16px; margin: 0; padding: 16px; list-style: none; background: #000; color: #EAF4FB; font-family: 'Inter Tight', system-ui, sans-serif; } .ds-flow li { position: relative; padding: 10px 14px; border: 1px solid #4F6478; font-size: 14px; font-weight: 500; line-height: 1.3; } .ds-flow li + li { margin-left: 40px; } .ds-flow li + li::before { content: ''; position: absolute; top: 50%; left: -41px; width: 40px; height: 1px; background: #6CABDD; } .ds-flow li + li::after { content: ''; position: absolute; top: calc(50% - 3px); left: -6px; border: 3px solid transparent; border-left: 5px solid #6CABDD; border-right: 0; } .ds-flow li.ds-key { border-color: #6CABDD; color: #6CABDD; } .ds-flow li:hover { border-color: #93A6B8; } .ds-flow li.ds-key:hover { border-color: #6CABDD; } .ds-flow li:focus-visible { outline: 2px solid #6CABDD; outline-offset: 3px; } .ds-flow li:active { border-color: #6CABDD; }"
+    },
+    {
+      "name": "Diagram Node",
+      "kind": "custom",
+      "refersTo": "diagram-node",
+      "description": "A node in the access and topology diagrams: black fill, edge border, tiny label, main line, mist note; the key node goes sky.",
+      "html": "<div class=\"ds-nodes\"><div class=\"ds-node\"><span class=\"ds-node-lbl\">Security group</span><span class=\"ds-node-main\">Membership</span><span class=\"ds-node-sub\">sets what the role can reach</span></div><span class=\"ds-wire\" aria-hidden=\"true\"></span><div class=\"ds-node ds-node--key\"><span class=\"ds-node-lbl\">App</span><span class=\"ds-node-main\">Access granted</span><span class=\"ds-node-sub\">right person, right conditions</span></div></div>",
+      "css": ".ds-nodes { display: flex; align-items: center; padding: 24px; background: #000; font-family: 'Inter Tight', system-ui, sans-serif; } .ds-node { display: grid; gap: 6px; padding: 18px 20px; background: #000; border: 1px solid #4F6478; } .ds-node--key { border-color: #6CABDD; } .ds-node-lbl { color: #93A6B8; font-size: 11px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; } .ds-node-main { color: #EAF4FB; font-size: 19px; font-weight: 600; letter-spacing: -.01em; } .ds-node--key .ds-node-main { color: #6CABDD; } .ds-node-sub { color: #93A6B8; font-size: 14px; } .ds-wire { flex: none; width: 56px; height: 1.5px; background: #6CABDD; } .ds-node:hover { border-color: #93A6B8; } .ds-node--key:hover { border-color: #6CABDD; } .ds-node:focus-visible { outline: 2px solid #6CABDD; outline-offset: 3px; } .ds-node:active { border-color: #6CABDD; }"
+    },
+    {
+      "name": "FAQ Item",
+      "kind": "custom",
+      "description": "Native details in a divider row with a sky plus that becomes a minus when open.",
+      "html": "<div class=\"ds-faq\"><details><summary>Are you open to remote roles?</summary><p>Yes. On-site, hybrid or remote.</p></details></div>",
+      "css": ".ds-faq { background: #000; border-top: 1px solid #1C2733; font-family: 'Inter Tight', system-ui, sans-serif; color: #EAF4FB; } .ds-faq details { border-bottom: 1px solid #1C2733; } .ds-faq summary { position: relative; display: block; padding: 24px 56px 24px 0; list-style: none; cursor: pointer; font-size: 20px; font-weight: 600; line-height: 1.35; letter-spacing: -.01em; } .ds-faq summary::-webkit-details-marker { display: none; } .ds-faq summary::before, .ds-faq summary::after { content: ''; position: absolute; right: 4px; top: 50%; width: 16px; height: 1.5px; background: #6CABDD; transition: transform .3s cubic-bezier(.16, 1, .3, 1); } .ds-faq summary::after { transform: rotate(90deg); } .ds-faq details[open] summary::after { transform: rotate(0); } .ds-faq summary:hover, .ds-faq summary:active { color: #6CABDD; } .ds-faq summary:focus-visible { outline: 2px solid #6CABDD; outline-offset: 3px; } .ds-faq p { max-width: 60ch; margin: 0; padding: 0 56px 28px 0; color: #93A6B8; }"
+    },
+    {
+      "name": "Stat Strip",
+      "kind": "custom",
+      "description": "Hero identity stats in cells divided by 1px line rules, first cell flush with the content column.",
+      "html": "<ul class=\"ds-stats\"><li><b>30+</b><span>client environments</span></li><li><b>80+</b><span>employees auto-provisioned</span></li><li><b>580+</b><span>tickets in 12 months</span></li></ul>",
+      "css": ".ds-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0; padding: 0; list-style: none; background: #000; font-family: 'Inter Tight', system-ui, sans-serif; } .ds-stats li { display: flex; flex-direction: column; gap: 6px; padding: 24px 24px 40px; border-top: 1px solid #1C2733; border-left: 1px solid #1C2733; } .ds-stats li:first-child { padding-left: 0; border-left: 0; } .ds-stats b { color: #EAF4FB; font-size: 44px; font-weight: 600; line-height: 1; letter-spacing: -.04em; font-variant-numeric: tabular-nums; } .ds-stats span { color: #93A6B8; font-size: 14px; line-height: 1.35; } .ds-stats li:hover { border-top-color: #1C2733; } .ds-stats li:focus-visible { outline: 2px solid #6CABDD; outline-offset: 3px; } .ds-stats li:active { border-top-color: #1C2733; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Access Decision",
+    "overview": "The page behaves like the thing Andy does for a living: a request travels a path, passes its checks, and is granted. Everything sits on pure black. The only atmosphere on the site is one open-water field behind the hero (navy, deep blue, ocean, a touch of sky and a thin line of foam, under film grain) that fades to black before the fold; past that point the page is black space, thin rules and type. Sky blue is the single voice that says \"this is the key thing\": the granted node, the link, the focus ring, the one solid button.\n\nStructure comes from 1px divider rows rather than boxes. Content lists (automations, jobs, side projects, skills, FAQ, contact routes) are full-width rows separated by hairlines. Boxes exist only where the world itself is a diagram: nodes on a sky wire, screenshot frames, and form fields. Headlines are large, uppercase and tightly tracked in Inter Tight; the one tonal counterpoint is a light italic lowercase word in the hero.\n\nThe site refuses the generic dark developer portfolio: no bracket or terminal labels, no card grids, no circuit-board decoration, no glow, no gradient text.",
+    "keyCharacteristics": [
+      "Pure black ground; one grainy open-water hero field, nowhere else.",
+      "Sky (#6CABDD) is the only accent, carried by links, keys, focus and the solid button.",
+      "1px divider rows in place of cards.",
+      "Sky wire-and-node diagrams as the signature explanatory device.",
+      "Large uppercase Inter Tight headlines at -0.04em tracking.",
+      "Flat: no elevation shadows, no rounded panels; pills only on buttons."
+    ],
+    "rules": [
+      { "name": "The One Accent Rule", "body": "Sky is the only accent color on the site. If something needs to stand out, it becomes sky; no second hue is introduced, including for error states (an invalid field takes a sky border and a written message in foam).", "section": "colors" },
+      { "name": "The Water Stays in the Hero Rule", "body": "Navy, deep and ocean fields appear only in the hero water (and its slim no-grain echo at the top of case studies). Below the fold the page is black.", "section": "colors" },
+      { "name": "The Edge Versus Line Rule", "body": "Anything you can operate or that represents a system node gets an edge (#4F6478) border; anything that merely separates content gets a line (#1C2733) hairline.", "section": "colors" },
+      { "name": "The Big and Quiet Rule", "body": "Headlines are huge and uppercase; everything supporting them is small, mixed-case or tiny uppercase labels in mist. There is no mid-size decorative type between the two.", "section": "typography" },
+      { "name": "The Black Floor Rule", "body": "Panels never lift off the page. Separation is a 1px line or black space, never a shadow, glow or tinted surface.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do keep the ground pure black (#000000) on every page and every section.",
+      "Do make sky (#6CABDD) the only accent, and reserve it for things that are interactive or that represent the key node, wire or result.",
+      "Do separate content with 1px line (#1C2733) rules and black space; use edge (#4F6478) only for borders of controls and diagram nodes.",
+      "Do explain systems as wire-and-node diagrams: square nodes, 1.5px sky wires, one sky key node.",
+      "Do set section headlines in uppercase Inter Tight 600 at about -0.04em tracking, and supporting copy in mist.",
+      "Do keep buttons as pills (999px) with 13px uppercase labels, one solid sky button per viewport.",
+      "Do give every motion a reduced-motion fallback where the final state is simply shown."
+    ],
+    "donts": [
+      "Don't put content in card grids, rounded panels or tinted boxes; bordered boxes are only for diagram nodes and their line-bordered diagram panels, screenshot frames and form fields.",
+      "Don't reuse the hero's open-water field or grain below the fold or as a section background.",
+      "Don't introduce a second accent hue, gradient text, glows or elevation shadows.",
+      "Don't add bracket labels, terminal prompts, circuit decoration or small uppercase eyebrow labels above section headlines.",
+      "Don't use icon glyphs; the only icons are the stroked arrow, CSS ticks, dots and the FAQ plus.",
+      "Don't add a second typeface or a second italic word; the light italic \"right\" in the hero is a one-off."
+    ]
+  }
+}

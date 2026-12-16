@@ -18,7 +18,7 @@
   <link rel="canonical" href="https://jasanchez.net/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,300&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -33,16 +33,14 @@
       <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
       <nav id="nav-links" class="nav-links" aria-label="Main">
         <div class="nav-center">
-          <a href="#about">About</a>
-          <a href="#experience">Experience</a>
           <a href="#work">Work</a>
+          <a href="#experience">Experience</a>
           <a href="#projects">Projects</a>
-          <a href="#skills">Skills</a>
-          <a href="#credentials">Credentials</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contact">Contact</a>
         </div>
         <div class="nav-right">
-          <a class="nav-site" href="https://github.com/Jose-A-Sanchez" aria-label="GitHub profile: Jose-A-Sanchez"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a>
-          <a class="btn btn-small" href="#contact">Let's talk</a>
+          <a class="btn btn-ghost btn-small" href="resume.pdf" target="_blank" rel="noopener">Resume (PDF)<span class="sr-only">, opens in a new tab</span></a>
         </div>
       </nav>
     </div>
@@ -51,54 +49,70 @@
   <main id="main">
     <!-- HERO -->
     <section class="hero">
-      <svg class="hero__bg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-        <path d="M10 10h2v2h-2zM30 10h2v2h-2zM50 10h2v2h-2zM70 10h2v2h-2zM90 10h2v2h-2zM350 10h2v2h-2zM370 10h2v2h-2zM390 10h2v2h-2zM410 10h2v2h-2zM430 10h2v2h-2zM450 10h2v2h-2zM470 10h2v2h-2zM490 10h2v2h-2zM1090 10h2v2h-2zM1110 10h2v2h-2zM1130 10h2v2h-2zM1150 10h2v2h-2zM1170 10h2v2h-2zM1190 10h2v2h-2zM1210 10h2v2h-2zM1230 10h2v2h-2zM1250 10h2v2h-2zM10 30h2v2h-2zM30 30h2v2h-2zM50 30h2v2h-2zM70 30h2v2h-2zM90 30h2v2h-2zM110 30h2v2h-2zM330 30h2v2h-2zM350 30h2v2h-2zM370 30h2v2h-2zM390 30h2v2h-2zM410 30h2v2h-2zM430 30h2v2h-2zM450 30h2v2h-2zM470 30h2v2h-2zM490 30h2v2h-2zM510 30h2v2h-2zM1090 30h2v2h-2zM1110 30h2v2h-2zM1130 30h2v2h-2zM1150 30h2v2h-2zM1170 30h2v2h-2zM1190 30h2v2h-2zM1210 30h2v2h-2zM1230 30h2v2h-2zM1250 30h2v2h-2zM10 50h2v2h-2zM30 50h2v2h-2zM50 50h2v2h-2zM70 50h2v2h-2zM90 50h2v2h-2zM110 50h2v2h-2zM130 50h2v2h-2zM330 50h2v2h-2zM350 50h2v2h-2zM370 50h2v2h-2zM390 50h2v2h-2zM410 50h2v2h-2zM430 50h2v2h-2zM450 50h2v2h-2zM470 50h2v2h-2zM490 50h2v2h-2zM510 50h2v2h-2zM530 50h2v2h-2zM1090 50h2v2h-2zM1110 50h2v2h-2zM1130 50h2v2h-2zM1150 50h2v2h-2zM1170 50h2v2h-2zM1190 50h2v2h-2zM1210 50h2v2h-2zM1230 50h2v2h-2zM1250 50h2v2h-2zM1270 50h2v2h-2zM10 70h2v2h-2zM30 70h2v2h-2zM50 70h2v2h-2zM70 70h2v2h-2zM90 70h2v2h-2zM110 70h2v2h-2zM130 70h2v2h-2zM150 70h2v2h-2zM310 70h2v2h-2zM330 70h2v2h-2zM350 70h2v2h-2zM370 70h2v2h-2zM390 70h2v2h-2zM410 70h2v2h-2zM430 70h2v2h-2zM450 70h2v2h-2zM470 70h2v2h-2zM490 70h2v2h-2zM510 70h2v2h-2zM530 70h2v2h-2zM550 70h2v2h-2zM1090 70h2v2h-2zM1110 70h2v2h-2zM1130 70h2v2h-2zM1150 70h2v2h-2zM1170 70h2v2h-2zM1190 70h2v2h-2zM1210 70h2v2h-2zM1230 70h2v2h-2zM1250 70h2v2h-2zM1270 70h2v2h-2zM1290 70h2v2h-2zM10 90h2v2h-2zM30 90h2v2h-2zM50 90h2v2h-2zM70 90h2v2h-2zM90 90h2v2h-2zM110 90h2v2h-2zM130 90h2v2h-2zM150 90h2v2h-2zM170 90h2v2h-2zM190 90h2v2h-2zM210 90h2v2h-2zM230 90h2v2h-2zM250 90h2v2h-2zM270 90h2v2h-2zM290 90h2v2h-2zM310 90h2v2h-2zM330 90h2v2h-2zM350 90h2v2h-2zM370 90h2v2h-2zM390 90h2v2h-2zM410 90h2v2h-2zM430 90h2v2h-2zM450 90h2v2h-2zM470 90h2v2h-2zM490 90h2v2h-2zM510 90h2v2h-2zM530 90h2v2h-2zM550 90h2v2h-2zM1090 90h2v2h-2zM1110 90h2v2h-2zM1130 90h2v2h-2zM1150 90h2v2h-2zM1170 90h2v2h-2zM1190 90h2v2h-2zM1210 90h2v2h-2zM1230 90h2v2h-2zM1250 90h2v2h-2zM1270 90h2v2h-2zM1290 90h2v2h-2zM1310 90h2v2h-2zM1330 90h2v2h-2zM1350 90h2v2h-2zM1370 90h2v2h-2zM1410 90h2v2h-2zM1430 90h2v2h-2zM50 110h2v2h-2zM70 110h2v2h-2zM90 110h2v2h-2zM110 110h2v2h-2zM130 110h2v2h-2zM150 110h2v2h-2zM170 110h2v2h-2zM190 110h2v2h-2zM210 110h2v2h-2zM230 110h2v2h-2zM250 110h2v2h-2zM270 110h2v2h-2zM290 110h2v2h-2zM310 110h2v2h-2zM330 110h2v2h-2zM350 110h2v2h-2zM370 110h2v2h-2zM390 110h2v2h-2zM410 110h2v2h-2zM430 110h2v2h-2zM450 110h2v2h-2zM470 110h2v2h-2zM490 110h2v2h-2zM510 110h2v2h-2zM530 110h2v2h-2zM550 110h2v2h-2zM570 110h2v2h-2zM910 110h2v2h-2zM930 110h2v2h-2zM950 110h2v2h-2zM970 110h2v2h-2zM990 110h2v2h-2zM1010 110h2v2h-2zM1030 110h2v2h-2zM1090 110h2v2h-2zM1110 110h2v2h-2zM1130 110h2v2h-2zM1150 110h2v2h-2zM1170 110h2v2h-2zM1190 110h2v2h-2zM1210 110h2v2h-2zM1230 110h2v2h-2zM1250 110h2v2h-2zM1270 110h2v2h-2zM1290 110h2v2h-2zM1310 110h2v2h-2zM1330 110h2v2h-2zM1350 110h2v2h-2zM1370 110h2v2h-2zM1390 110h2v2h-2zM1410 110h2v2h-2zM1430 110h2v2h-2zM70 130h2v2h-2zM90 130h2v2h-2zM110 130h2v2h-2zM130 130h2v2h-2zM150 130h2v2h-2zM170 130h2v2h-2zM190 130h2v2h-2zM210 130h2v2h-2zM230 130h2v2h-2zM250 130h2v2h-2zM270 130h2v2h-2zM290 130h2v2h-2zM310 130h2v2h-2zM330 130h2v2h-2zM350 130h2v2h-2zM370 130h2v2h-2zM390 130h2v2h-2zM410 130h2v2h-2zM430 130h2v2h-2zM450 130h2v2h-2zM470 130h2v2h-2zM490 130h2v2h-2zM510 130h2v2h-2zM530 130h2v2h-2zM550 130h2v2h-2zM570 130h2v2h-2zM890 130h2v2h-2zM910 130h2v2h-2zM930 130h2v2h-2zM950 130h2v2h-2zM970 130h2v2h-2zM990 130h2v2h-2zM1010 130h2v2h-2zM1030 130h2v2h-2zM1050 130h2v2h-2zM1070 130h2v2h-2zM1130 130h2v2h-2zM1150 130h2v2h-2zM1170 130h2v2h-2zM1190 130h2v2h-2zM1210 130h2v2h-2zM1230 130h2v2h-2zM1250 130h2v2h-2zM1270 130h2v2h-2zM1290 130h2v2h-2zM1310 130h2v2h-2zM1330 130h2v2h-2zM1350 130h2v2h-2zM1370 130h2v2h-2zM1390 130h2v2h-2zM1410 130h2v2h-2zM1430 130h2v2h-2zM70 150h2v2h-2zM90 150h2v2h-2zM110 150h2v2h-2zM130 150h2v2h-2zM150 150h2v2h-2zM170 150h2v2h-2zM190 150h2v2h-2zM210 150h2v2h-2zM230 150h2v2h-2zM250 150h2v2h-2zM270 150h2v2h-2zM290 150h2v2h-2zM310 150h2v2h-2zM330 150h2v2h-2zM350 150h2v2h-2zM370 150h2v2h-2zM390 150h2v2h-2zM410 150h2v2h-2zM430 150h2v2h-2zM450 150h2v2h-2zM470 150h2v2h-2zM490 150h2v2h-2zM510 150h2v2h-2zM530 150h2v2h-2zM550 150h2v2h-2zM570 150h2v2h-2zM870 150h2v2h-2zM890 150h2v2h-2zM910 150h2v2h-2zM930 150h2v2h-2zM950 150h2v2h-2zM970 150h2v2h-2zM990 150h2v2h-2zM1010 150h2v2h-2zM1030 150h2v2h-2zM1050 150h2v2h-2zM1070 150h2v2h-2zM1170 150h2v2h-2zM1190 150h2v2h-2zM1210 150h2v2h-2zM1230 150h2v2h-2zM1250 150h2v2h-2zM1270 150h2v2h-2zM1290 150h2v2h-2zM1310 150h2v2h-2zM1330 150h2v2h-2zM1350 150h2v2h-2zM1370 150h2v2h-2zM1390 150h2v2h-2zM1410 150h2v2h-2zM1430 150h2v2h-2zM90 170h2v2h-2zM110 170h2v2h-2zM130 170h2v2h-2zM150 170h2v2h-2zM170 170h2v2h-2zM190 170h2v2h-2zM210 170h2v2h-2zM230 170h2v2h-2zM250 170h2v2h-2zM270 170h2v2h-2zM290 170h2v2h-2zM310 170h2v2h-2zM330 170h2v2h-2zM350 170h2v2h-2zM370 170h2v2h-2zM390 170h2v2h-2zM410 170h2v2h-2zM430 170h2v2h-2zM450 170h2v2h-2zM470 170h2v2h-2zM490 170h2v2h-2zM510 170h2v2h-2zM530 170h2v2h-2zM550 170h2v2h-2zM570 170h2v2h-2zM870 170h2v2h-2zM890 170h2v2h-2zM910 170h2v2h-2zM930 170h2v2h-2zM950 170h2v2h-2zM970 170h2v2h-2zM990 170h2v2h-2zM1010 170h2v2h-2zM1030 170h2v2h-2zM1050 170h2v2h-2zM1070 170h2v2h-2zM1090 170h2v2h-2zM1190 170h2v2h-2zM1210 170h2v2h-2zM1230 170h2v2h-2zM1250 170h2v2h-2zM1270 170h2v2h-2zM1290 170h2v2h-2zM1310 170h2v2h-2zM1330 170h2v2h-2zM1350 170h2v2h-2zM1370 170h2v2h-2zM1390 170h2v2h-2zM1410 170h2v2h-2zM1430 170h2v2h-2zM90 190h2v2h-2zM110 190h2v2h-2zM130 190h2v2h-2zM150 190h2v2h-2zM170 190h2v2h-2zM190 190h2v2h-2zM210 190h2v2h-2zM230 190h2v2h-2zM250 190h2v2h-2zM270 190h2v2h-2zM290 190h2v2h-2zM310 190h2v2h-2zM330 190h2v2h-2zM350 190h2v2h-2zM370 190h2v2h-2zM390 190h2v2h-2zM410 190h2v2h-2zM430 190h2v2h-2zM450 190h2v2h-2zM470 190h2v2h-2zM490 190h2v2h-2zM510 190h2v2h-2zM530 190h2v2h-2zM550 190h2v2h-2zM570 190h2v2h-2zM590 190h2v2h-2zM870 190h2v2h-2zM890 190h2v2h-2zM910 190h2v2h-2zM930 190h2v2h-2zM950 190h2v2h-2zM970 190h2v2h-2zM990 190h2v2h-2zM1010 190h2v2h-2zM1030 190h2v2h-2zM1050 190h2v2h-2zM1070 190h2v2h-2zM1090 190h2v2h-2zM1190 190h2v2h-2zM1210 190h2v2h-2zM1230 190h2v2h-2zM1250 190h2v2h-2zM1270 190h2v2h-2zM1290 190h2v2h-2zM1310 190h2v2h-2zM1330 190h2v2h-2zM1350 190h2v2h-2zM1370 190h2v2h-2zM1390 190h2v2h-2zM1410 190h2v2h-2zM1430 190h2v2h-2zM90 210h2v2h-2zM110 210h2v2h-2zM130 210h2v2h-2zM150 210h2v2h-2zM170 210h2v2h-2zM190 210h2v2h-2zM210 210h2v2h-2zM230 210h2v2h-2zM250 210h2v2h-2zM270 210h2v2h-2zM290 210h2v2h-2zM310 210h2v2h-2zM330 210h2v2h-2zM350 210h2v2h-2zM370 210h2v2h-2zM390 210h2v2h-2zM410 210h2v2h-2zM430 210h2v2h-2zM450 210h2v2h-2zM470 210h2v2h-2zM490 210h2v2h-2zM510 210h2v2h-2zM530 210h2v2h-2zM550 210h2v2h-2zM570 210h2v2h-2zM590 210h2v2h-2zM870 210h2v2h-2zM890 210h2v2h-2zM910 210h2v2h-2zM930 210h2v2h-2zM950 210h2v2h-2zM970 210h2v2h-2zM990 210h2v2h-2zM1010 210h2v2h-2zM1030 210h2v2h-2zM1050 210h2v2h-2zM1070 210h2v2h-2zM1090 210h2v2h-2zM1110 210h2v2h-2zM1190 210h2v2h-2zM1210 210h2v2h-2zM1230 210h2v2h-2zM1250 210h2v2h-2zM1270 210h2v2h-2zM1290 210h2v2h-2zM1310 210h2v2h-2zM1330 210h2v2h-2zM1350 210h2v2h-2zM1370 210h2v2h-2zM1390 210h2v2h-2zM1410 210h2v2h-2zM1430 210h2v2h-2zM90 230h2v2h-2zM110 230h2v2h-2zM130 230h2v2h-2zM150 230h2v2h-2zM170 230h2v2h-2zM190 230h2v2h-2zM210 230h2v2h-2zM230 230h2v2h-2zM250 230h2v2h-2zM270 230h2v2h-2zM290 230h2v2h-2zM310 230h2v2h-2zM330 230h2v2h-2zM350 230h2v2h-2zM370 230h2v2h-2zM390 230h2v2h-2zM410 230h2v2h-2zM430 230h2v2h-2zM450 230h2v2h-2zM470 230h2v2h-2zM490 230h2v2h-2zM510 230h2v2h-2zM530 230h2v2h-2zM550 230h2v2h-2zM570 230h2v2h-2zM590 230h2v2h-2zM870 230h2v2h-2zM890 230h2v2h-2zM910 230h2v2h-2zM930 230h2v2h-2zM950 230h2v2h-2zM970 230h2v2h-2zM990 230h2v2h-2zM1010 230h2v2h-2zM1030 230h2v2h-2zM1050 230h2v2h-2zM1070 230h2v2h-2zM1090 230h2v2h-2zM1110 230h2v2h-2zM1130 230h2v2h-2zM1190 230h2v2h-2zM1210 230h2v2h-2zM1230 230h2v2h-2zM1250 230h2v2h-2zM1270 230h2v2h-2zM1290 230h2v2h-2zM1310 230h2v2h-2zM1330 230h2v2h-2zM1350 230h2v2h-2zM1370 230h2v2h-2zM1390 230h2v2h-2zM1410 230h2v2h-2zM1430 230h2v2h-2zM90 250h2v2h-2zM110 250h2v2h-2zM130 250h2v2h-2zM150 250h2v2h-2zM170 250h2v2h-2zM190 250h2v2h-2zM210 250h2v2h-2zM230 250h2v2h-2zM250 250h2v2h-2zM270 250h2v2h-2zM290 250h2v2h-2zM310 250h2v2h-2zM330 250h2v2h-2zM350 250h2v2h-2zM370 250h2v2h-2zM390 250h2v2h-2zM410 250h2v2h-2zM430 250h2v2h-2zM450 250h2v2h-2zM470 250h2v2h-2zM490 250h2v2h-2zM630 250h2v2h-2zM650 250h2v2h-2zM670 250h2v2h-2zM870 250h2v2h-2zM890 250h2v2h-2zM910 250h2v2h-2zM930 250h2v2h-2zM950 250h2v2h-2zM970 250h2v2h-2zM990 250h2v2h-2zM1010 250h2v2h-2zM1030 250h2v2h-2zM1050 250h2v2h-2zM1070 250h2v2h-2zM1090 250h2v2h-2zM1110 250h2v2h-2zM1130 250h2v2h-2zM1150 250h2v2h-2zM1170 250h2v2h-2zM1190 250h2v2h-2zM1210 250h2v2h-2zM1230 250h2v2h-2zM1250 250h2v2h-2zM1270 250h2v2h-2zM1290 250h2v2h-2zM1310 250h2v2h-2zM1330 250h2v2h-2zM1350 250h2v2h-2zM1370 250h2v2h-2zM1390 250h2v2h-2zM1410 250h2v2h-2zM1430 250h2v2h-2zM50 270h2v2h-2zM70 270h2v2h-2zM90 270h2v2h-2zM110 270h2v2h-2zM130 270h2v2h-2zM150 270h2v2h-2zM170 270h2v2h-2zM190 270h2v2h-2zM210 270h2v2h-2zM230 270h2v2h-2zM250 270h2v2h-2zM270 270h2v2h-2zM290 270h2v2h-2zM310 270h2v2h-2zM330 270h2v2h-2zM350 270h2v2h-2zM370 270h2v2h-2zM390 270h2v2h-2zM410 270h2v2h-2zM430 270h2v2h-2zM450 270h2v2h-2zM470 270h2v2h-2zM630 270h2v2h-2zM650 270h2v2h-2zM670 270h2v2h-2zM690 270h2v2h-2zM710 270h2v2h-2zM730 270h2v2h-2zM750 270h2v2h-2zM770 270h2v2h-2zM910 270h2v2h-2zM930 270h2v2h-2zM950 270h2v2h-2zM970 270h2v2h-2zM990 270h2v2h-2zM1010 270h2v2h-2zM1030 270h2v2h-2zM1050 270h2v2h-2zM1070 270h2v2h-2zM1090 270h2v2h-2zM1110 270h2v2h-2zM1130 270h2v2h-2zM1150 270h2v2h-2zM1170 270h2v2h-2zM1190 270h2v2h-2zM1210 270h2v2h-2zM1230 270h2v2h-2zM1250 270h2v2h-2zM1270 270h2v2h-2zM1290 270h2v2h-2zM1310 270h2v2h-2zM1330 270h2v2h-2zM1350 270h2v2h-2zM1370 270h2v2h-2zM1390 270h2v2h-2zM1410 270h2v2h-2zM1430 270h2v2h-2zM10 290h2v2h-2zM30 290h2v2h-2zM50 290h2v2h-2zM70 290h2v2h-2zM90 290h2v2h-2zM110 290h2v2h-2zM130 290h2v2h-2zM150 290h2v2h-2zM170 290h2v2h-2zM190 290h2v2h-2zM210 290h2v2h-2zM230 290h2v2h-2zM250 290h2v2h-2zM270 290h2v2h-2zM290 290h2v2h-2zM310 290h2v2h-2zM330 290h2v2h-2zM350 290h2v2h-2zM370 290h2v2h-2zM390 290h2v2h-2zM410 290h2v2h-2zM430 290h2v2h-2zM450 290h2v2h-2zM470 290h2v2h-2zM630 290h2v2h-2zM650 290h2v2h-2zM670 290h2v2h-2zM690 290h2v2h-2zM710 290h2v2h-2zM730 290h2v2h-2zM750 290h2v2h-2zM770 290h2v2h-2zM790 290h2v2h-2zM810 290h2v2h-2zM970 290h2v2h-2zM990 290h2v2h-2zM1010 290h2v2h-2zM1030 290h2v2h-2zM1050 290h2v2h-2zM1070 290h2v2h-2zM1090 290h2v2h-2zM1110 290h2v2h-2zM1130 290h2v2h-2zM1150 290h2v2h-2zM1170 290h2v2h-2zM1190 290h2v2h-2zM1210 290h2v2h-2zM1230 290h2v2h-2zM1250 290h2v2h-2zM1270 290h2v2h-2zM1290 290h2v2h-2zM1310 290h2v2h-2zM1330 290h2v2h-2zM1350 290h2v2h-2zM1370 290h2v2h-2zM1390 290h2v2h-2zM1410 290h2v2h-2zM1430 290h2v2h-2zM10 310h2v2h-2zM30 310h2v2h-2zM50 310h2v2h-2zM70 310h2v2h-2zM90 310h2v2h-2zM110 310h2v2h-2zM130 310h2v2h-2zM150 310h2v2h-2zM170 310h2v2h-2zM190 310h2v2h-2zM210 310h2v2h-2zM230 310h2v2h-2zM250 310h2v2h-2zM270 310h2v2h-2zM290 310h2v2h-2zM310 310h2v2h-2zM330 310h2v2h-2zM350 310h2v2h-2zM370 310h2v2h-2zM390 310h2v2h-2zM410 310h2v2h-2zM430 310h2v2h-2zM450 310h2v2h-2zM630 310h2v2h-2zM650 310h2v2h-2zM670 310h2v2h-2zM690 310h2v2h-2zM710 310h2v2h-2zM730 310h2v2h-2zM750 310h2v2h-2zM770 310h2v2h-2zM790 310h2v2h-2zM810 310h2v2h-2zM830 310h2v2h-2zM1030 310h2v2h-2zM1050 310h2v2h-2zM1070 310h2v2h-2zM1090 310h2v2h-2zM1110 310h2v2h-2zM1130 310h2v2h-2zM1150 310h2v2h-2zM1170 310h2v2h-2zM1190 310h2v2h-2zM1210 310h2v2h-2zM1230 310h2v2h-2zM1250 310h2v2h-2zM1270 310h2v2h-2zM1290 310h2v2h-2zM1310 310h2v2h-2zM1330 310h2v2h-2zM1350 310h2v2h-2zM1370 310h2v2h-2zM1390 310h2v2h-2zM1410 310h2v2h-2zM1430 310h2v2h-2zM10 330h2v2h-2zM30 330h2v2h-2zM50 330h2v2h-2zM70 330h2v2h-2zM90 330h2v2h-2zM110 330h2v2h-2zM130 330h2v2h-2zM150 330h2v2h-2zM170 330h2v2h-2zM190 330h2v2h-2zM210 330h2v2h-2zM230 330h2v2h-2zM250 330h2v2h-2zM270 330h2v2h-2zM290 330h2v2h-2zM310 330h2v2h-2zM330 330h2v2h-2zM350 330h2v2h-2zM370 330h2v2h-2zM390 330h2v2h-2zM410 330h2v2h-2zM430 330h2v2h-2zM450 330h2v2h-2zM650 330h2v2h-2zM670 330h2v2h-2zM690 330h2v2h-2zM710 330h2v2h-2zM730 330h2v2h-2zM750 330h2v2h-2zM770 330h2v2h-2zM790 330h2v2h-2zM810 330h2v2h-2zM830 330h2v2h-2zM1050 330h2v2h-2zM1070 330h2v2h-2zM1090 330h2v2h-2zM1110 330h2v2h-2zM1130 330h2v2h-2zM1150 330h2v2h-2zM1170 330h2v2h-2zM1190 330h2v2h-2zM1210 330h2v2h-2zM1230 330h2v2h-2zM1250 330h2v2h-2zM1270 330h2v2h-2zM1290 330h2v2h-2zM1310 330h2v2h-2zM1330 330h2v2h-2zM1350 330h2v2h-2zM1370 330h2v2h-2zM1390 330h2v2h-2zM1410 330h2v2h-2zM1430 330h2v2h-2zM10 350h2v2h-2zM30 350h2v2h-2zM50 350h2v2h-2zM70 350h2v2h-2zM90 350h2v2h-2zM110 350h2v2h-2zM130 350h2v2h-2zM150 350h2v2h-2zM170 350h2v2h-2zM190 350h2v2h-2zM210 350h2v2h-2zM230 350h2v2h-2zM250 350h2v2h-2zM270 350h2v2h-2zM290 350h2v2h-2zM310 350h2v2h-2zM330 350h2v2h-2zM350 350h2v2h-2zM370 350h2v2h-2zM390 350h2v2h-2zM410 350h2v2h-2zM430 350h2v2h-2zM450 350h2v2h-2zM470 350h2v2h-2zM650 350h2v2h-2zM670 350h2v2h-2zM690 350h2v2h-2zM710 350h2v2h-2zM730 350h2v2h-2zM750 350h2v2h-2zM770 350h2v2h-2zM790 350h2v2h-2zM810 350h2v2h-2zM830 350h2v2h-2zM1070 350h2v2h-2zM1090 350h2v2h-2zM1110 350h2v2h-2zM1130 350h2v2h-2zM1150 350h2v2h-2zM1170 350h2v2h-2zM1190 350h2v2h-2zM1210 350h2v2h-2zM1230 350h2v2h-2zM1250 350h2v2h-2zM1270 350h2v2h-2zM1290 350h2v2h-2zM1310 350h2v2h-2zM1330 350h2v2h-2zM1350 350h2v2h-2zM1370 350h2v2h-2zM1390 350h2v2h-2zM1410 350h2v2h-2zM1430 350h2v2h-2zM10 370h2v2h-2zM30 370h2v2h-2zM50 370h2v2h-2zM70 370h2v2h-2zM90 370h2v2h-2zM110 370h2v2h-2zM130 370h2v2h-2zM150 370h2v2h-2zM170 370h2v2h-2zM190 370h2v2h-2zM210 370h2v2h-2zM230 370h2v2h-2zM250 370h2v2h-2zM270 370h2v2h-2zM290 370h2v2h-2zM310 370h2v2h-2zM330 370h2v2h-2zM350 370h2v2h-2zM370 370h2v2h-2zM390 370h2v2h-2zM410 370h2v2h-2zM430 370h2v2h-2zM450 370h2v2h-2zM470 370h2v2h-2zM670 370h2v2h-2zM690 370h2v2h-2zM710 370h2v2h-2zM730 370h2v2h-2zM750 370h2v2h-2zM770 370h2v2h-2zM790 370h2v2h-2zM810 370h2v2h-2zM1090 370h2v2h-2zM1110 370h2v2h-2zM1130 370h2v2h-2zM1150 370h2v2h-2zM1170 370h2v2h-2zM1190 370h2v2h-2zM1210 370h2v2h-2zM1230 370h2v2h-2zM1250 370h2v2h-2zM1270 370h2v2h-2zM1290 370h2v2h-2zM1310 370h2v2h-2zM1330 370h2v2h-2zM1350 370h2v2h-2zM1370 370h2v2h-2zM1390 370h2v2h-2zM1410 370h2v2h-2zM1430 370h2v2h-2zM10 390h2v2h-2zM30 390h2v2h-2zM50 390h2v2h-2zM70 390h2v2h-2zM90 390h2v2h-2zM110 390h2v2h-2zM130 390h2v2h-2zM150 390h2v2h-2zM170 390h2v2h-2zM190 390h2v2h-2zM210 390h2v2h-2zM230 390h2v2h-2zM250 390h2v2h-2zM270 390h2v2h-2zM290 390h2v2h-2zM310 390h2v2h-2zM330 390h2v2h-2zM350 390h2v2h-2zM370 390h2v2h-2zM390 390h2v2h-2zM410 390h2v2h-2zM430 390h2v2h-2zM450 390h2v2h-2zM470 390h2v2h-2zM490 390h2v2h-2zM690 390h2v2h-2zM710 390h2v2h-2zM730 390h2v2h-2zM750 390h2v2h-2zM770 390h2v2h-2zM790 390h2v2h-2zM810 390h2v2h-2zM1090 390h2v2h-2zM1110 390h2v2h-2zM1130 390h2v2h-2zM1150 390h2v2h-2zM1170 390h2v2h-2zM1190 390h2v2h-2zM1210 390h2v2h-2zM1230 390h2v2h-2zM1250 390h2v2h-2zM1270 390h2v2h-2zM1290 390h2v2h-2zM1310 390h2v2h-2zM1330 390h2v2h-2zM1350 390h2v2h-2zM1370 390h2v2h-2zM1390 390h2v2h-2zM1410 390h2v2h-2zM1430 390h2v2h-2zM10 410h2v2h-2zM30 410h2v2h-2zM50 410h2v2h-2zM70 410h2v2h-2zM90 410h2v2h-2zM110 410h2v2h-2zM130 410h2v2h-2zM150 410h2v2h-2zM170 410h2v2h-2zM190 410h2v2h-2zM210 410h2v2h-2zM230 410h2v2h-2zM250 410h2v2h-2zM270 410h2v2h-2zM290 410h2v2h-2zM310 410h2v2h-2zM330 410h2v2h-2zM350 410h2v2h-2zM370 410h2v2h-2zM390 410h2v2h-2zM410 410h2v2h-2zM430 410h2v2h-2zM450 410h2v2h-2zM470 410h2v2h-2zM490 410h2v2h-2zM730 410h2v2h-2zM750 410h2v2h-2zM770 410h2v2h-2zM1090 410h2v2h-2zM1110 410h2v2h-2zM1130 410h2v2h-2zM1150 410h2v2h-2zM1170 410h2v2h-2zM1190 410h2v2h-2zM1210 410h2v2h-2zM1230 410h2v2h-2zM1250 410h2v2h-2zM1270 410h2v2h-2zM1290 410h2v2h-2zM1310 410h2v2h-2zM1330 410h2v2h-2zM1350 410h2v2h-2zM1370 410h2v2h-2zM1390 410h2v2h-2zM1410 410h2v2h-2zM1430 410h2v2h-2zM10 430h2v2h-2zM30 430h2v2h-2zM50 430h2v2h-2zM70 430h2v2h-2zM90 430h2v2h-2zM110 430h2v2h-2zM130 430h2v2h-2zM150 430h2v2h-2zM170 430h2v2h-2zM190 430h2v2h-2zM210 430h2v2h-2zM230 430h2v2h-2zM250 430h2v2h-2zM270 430h2v2h-2zM290 430h2v2h-2zM310 430h2v2h-2zM330 430h2v2h-2zM350 430h2v2h-2zM370 430h2v2h-2zM390 430h2v2h-2zM410 430h2v2h-2zM430 430h2v2h-2zM450 430h2v2h-2zM470 430h2v2h-2zM490 430h2v2h-2zM510 430h2v2h-2zM530 430h2v2h-2zM1110 430h2v2h-2zM1130 430h2v2h-2zM1150 430h2v2h-2zM1170 430h2v2h-2zM1190 430h2v2h-2zM1210 430h2v2h-2zM1230 430h2v2h-2zM1250 430h2v2h-2zM1270 430h2v2h-2zM1290 430h2v2h-2zM1310 430h2v2h-2zM1330 430h2v2h-2zM1350 430h2v2h-2zM1370 430h2v2h-2zM1390 430h2v2h-2zM1410 430h2v2h-2zM1430 430h2v2h-2zM10 450h2v2h-2zM30 450h2v2h-2zM50 450h2v2h-2zM70 450h2v2h-2zM90 450h2v2h-2zM110 450h2v2h-2zM130 450h2v2h-2zM150 450h2v2h-2zM170 450h2v2h-2zM190 450h2v2h-2zM210 450h2v2h-2zM230 450h2v2h-2zM250 450h2v2h-2zM270 450h2v2h-2zM390 450h2v2h-2zM410 450h2v2h-2zM430 450h2v2h-2zM450 450h2v2h-2zM470 450h2v2h-2zM490 450h2v2h-2zM510 450h2v2h-2zM530 450h2v2h-2zM550 450h2v2h-2zM1110 450h2v2h-2zM1130 450h2v2h-2zM1150 450h2v2h-2zM1170 450h2v2h-2zM1190 450h2v2h-2zM1210 450h2v2h-2zM1230 450h2v2h-2zM1250 450h2v2h-2zM1270 450h2v2h-2zM1290 450h2v2h-2zM1310 450h2v2h-2zM1330 450h2v2h-2zM1350 450h2v2h-2zM1370 450h2v2h-2zM1390 450h2v2h-2zM10 470h2v2h-2zM30 470h2v2h-2zM50 470h2v2h-2zM70 470h2v2h-2zM90 470h2v2h-2zM110 470h2v2h-2zM130 470h2v2h-2zM150 470h2v2h-2zM170 470h2v2h-2zM190 470h2v2h-2zM210 470h2v2h-2zM230 470h2v2h-2zM250 470h2v2h-2zM430 470h2v2h-2zM450 470h2v2h-2zM470 470h2v2h-2zM490 470h2v2h-2zM510 470h2v2h-2zM530 470h2v2h-2zM550 470h2v2h-2zM570 470h2v2h-2zM1130 470h2v2h-2zM1150 470h2v2h-2zM1170 470h2v2h-2zM1190 470h2v2h-2zM1210 470h2v2h-2zM1230 470h2v2h-2zM1250 470h2v2h-2zM1270 470h2v2h-2zM1290 470h2v2h-2zM1310 470h2v2h-2zM1330 470h2v2h-2zM1350 470h2v2h-2zM1370 470h2v2h-2zM10 490h2v2h-2zM30 490h2v2h-2zM50 490h2v2h-2zM70 490h2v2h-2zM90 490h2v2h-2zM110 490h2v2h-2zM130 490h2v2h-2zM150 490h2v2h-2zM170 490h2v2h-2zM190 490h2v2h-2zM210 490h2v2h-2zM230 490h2v2h-2zM450 490h2v2h-2zM470 490h2v2h-2zM490 490h2v2h-2zM510 490h2v2h-2zM530 490h2v2h-2zM550 490h2v2h-2zM570 490h2v2h-2zM1130 490h2v2h-2zM1150 490h2v2h-2zM1170 490h2v2h-2zM1190 490h2v2h-2zM1210 490h2v2h-2zM1230 490h2v2h-2zM1250 490h2v2h-2zM1270 490h2v2h-2zM1290 490h2v2h-2zM1310 490h2v2h-2zM1330 490h2v2h-2zM1350 490h2v2h-2zM1370 490h2v2h-2zM30 510h2v2h-2zM50 510h2v2h-2zM70 510h2v2h-2zM90 510h2v2h-2zM110 510h2v2h-2zM130 510h2v2h-2zM150 510h2v2h-2zM170 510h2v2h-2zM190 510h2v2h-2zM210 510h2v2h-2zM230 510h2v2h-2zM470 510h2v2h-2zM490 510h2v2h-2zM510 510h2v2h-2zM530 510h2v2h-2zM550 510h2v2h-2zM570 510h2v2h-2zM1150 510h2v2h-2zM1170 510h2v2h-2zM1190 510h2v2h-2zM1210 510h2v2h-2zM1230 510h2v2h-2zM1250 510h2v2h-2zM1270 510h2v2h-2zM1290 510h2v2h-2zM1310 510h2v2h-2zM1330 510h2v2h-2zM1350 510h2v2h-2zM70 530h2v2h-2zM90 530h2v2h-2zM110 530h2v2h-2zM130 530h2v2h-2zM150 530h2v2h-2zM170 530h2v2h-2zM190 530h2v2h-2zM210 530h2v2h-2zM470 530h2v2h-2zM490 530h2v2h-2zM510 530h2v2h-2zM530 530h2v2h-2zM550 530h2v2h-2zM570 530h2v2h-2zM1170 530h2v2h-2zM1190 530h2v2h-2zM1210 530h2v2h-2zM1230 530h2v2h-2zM1250 530h2v2h-2zM1270 530h2v2h-2zM1290 530h2v2h-2zM1310 530h2v2h-2zM1330 530h2v2h-2zM1350 530h2v2h-2zM110 550h2v2h-2zM130 550h2v2h-2zM150 550h2v2h-2zM170 550h2v2h-2zM190 550h2v2h-2zM490 550h2v2h-2zM510 550h2v2h-2zM530 550h2v2h-2zM550 550h2v2h-2zM570 550h2v2h-2zM1190 550h2v2h-2zM1210 550h2v2h-2zM1230 550h2v2h-2zM1250 550h2v2h-2zM1270 550h2v2h-2zM1290 550h2v2h-2zM1310 550h2v2h-2zM1330 550h2v2h-2zM310 650h2v2h-2zM330 650h2v2h-2zM350 650h2v2h-2zM290 670h2v2h-2zM310 670h2v2h-2zM330 670h2v2h-2zM350 670h2v2h-2zM370 670h2v2h-2zM390 670h2v2h-2zM1430 670h2v2h-2zM290 690h2v2h-2zM310 690h2v2h-2zM330 690h2v2h-2zM350 690h2v2h-2zM370 690h2v2h-2zM390 690h2v2h-2zM410 690h2v2h-2zM1430 690h2v2h-2zM290 710h2v2h-2zM310 710h2v2h-2zM330 710h2v2h-2zM350 710h2v2h-2zM370 710h2v2h-2zM390 710h2v2h-2zM410 710h2v2h-2zM430 710h2v2h-2zM1430 710h2v2h-2zM290 730h2v2h-2zM310 730h2v2h-2zM330 730h2v2h-2zM350 730h2v2h-2zM370 730h2v2h-2zM390 730h2v2h-2zM410 730h2v2h-2zM430 730h2v2h-2zM1430 730h2v2h-2zM290 750h2v2h-2zM310 750h2v2h-2zM330 750h2v2h-2zM350 750h2v2h-2zM370 750h2v2h-2zM390 750h2v2h-2zM410 750h2v2h-2zM430 750h2v2h-2zM1410 750h2v2h-2zM1430 750h2v2h-2zM270 770h2v2h-2zM290 770h2v2h-2zM310 770h2v2h-2zM330 770h2v2h-2zM350 770h2v2h-2zM370 770h2v2h-2zM390 770h2v2h-2zM410 770h2v2h-2zM430 770h2v2h-2zM1410 770h2v2h-2zM1430 770h2v2h-2zM250 790h2v2h-2zM270 790h2v2h-2zM290 790h2v2h-2zM310 790h2v2h-2zM330 790h2v2h-2zM350 790h2v2h-2zM370 790h2v2h-2zM390 790h2v2h-2zM410 790h2v2h-2zM430 790h2v2h-2zM450 790h2v2h-2zM1390 790h2v2h-2zM1410 790h2v2h-2zM1430 790h2v2h-2zM170 810h2v2h-2zM190 810h2v2h-2zM210 810h2v2h-2zM230 810h2v2h-2zM250 810h2v2h-2zM270 810h2v2h-2zM290 810h2v2h-2zM310 810h2v2h-2zM330 810h2v2h-2zM350 810h2v2h-2zM370 810h2v2h-2zM390 810h2v2h-2zM410 810h2v2h-2zM430 810h2v2h-2zM450 810h2v2h-2zM1250 810h2v2h-2zM1270 810h2v2h-2zM1290 810h2v2h-2zM1310 810h2v2h-2zM1330 810h2v2h-2zM1350 810h2v2h-2zM1370 810h2v2h-2zM1390 810h2v2h-2zM1410 810h2v2h-2zM1430 810h2v2h-2zM110 830h2v2h-2zM130 830h2v2h-2zM150 830h2v2h-2zM170 830h2v2h-2zM190 830h2v2h-2zM210 830h2v2h-2zM230 830h2v2h-2zM250 830h2v2h-2zM270 830h2v2h-2zM290 830h2v2h-2zM310 830h2v2h-2zM330 830h2v2h-2zM350 830h2v2h-2zM370 830h2v2h-2zM390 830h2v2h-2zM410 830h2v2h-2zM430 830h2v2h-2zM1210 830h2v2h-2zM1230 830h2v2h-2zM1250 830h2v2h-2zM1270 830h2v2h-2zM1290 830h2v2h-2zM1310 830h2v2h-2zM1330 830h2v2h-2zM1350 830h2v2h-2zM1370 830h2v2h-2zM1390 830h2v2h-2zM1410 830h2v2h-2zM1430 830h2v2h-2zM90 850h2v2h-2zM110 850h2v2h-2zM130 850h2v2h-2zM150 850h2v2h-2zM170 850h2v2h-2zM190 850h2v2h-2zM210 850h2v2h-2zM230 850h2v2h-2zM250 850h2v2h-2zM270 850h2v2h-2zM290 850h2v2h-2zM310 850h2v2h-2zM330 850h2v2h-2zM350 850h2v2h-2zM370 850h2v2h-2zM390 850h2v2h-2zM410 850h2v2h-2zM430 850h2v2h-2zM1210 850h2v2h-2zM1230 850h2v2h-2zM1250 850h2v2h-2zM1270 850h2v2h-2zM1290 850h2v2h-2zM1310 850h2v2h-2zM1330 850h2v2h-2zM1350 850h2v2h-2zM1370 850h2v2h-2zM1390 850h2v2h-2zM1410 850h2v2h-2zM1430 850h2v2h-2zM70 870h2v2h-2zM90 870h2v2h-2zM110 870h2v2h-2zM130 870h2v2h-2zM150 870h2v2h-2zM170 870h2v2h-2zM190 870h2v2h-2zM210 870h2v2h-2zM230 870h2v2h-2zM250 870h2v2h-2zM270 870h2v2h-2zM290 870h2v2h-2zM310 870h2v2h-2zM330 870h2v2h-2zM350 870h2v2h-2zM370 870h2v2h-2zM390 870h2v2h-2zM1190 870h2v2h-2zM1210 870h2v2h-2zM1230 870h2v2h-2zM1250 870h2v2h-2zM1270 870h2v2h-2zM1290 870h2v2h-2zM1310 870h2v2h-2zM1330 870h2v2h-2zM1350 870h2v2h-2zM1370 870h2v2h-2zM1390 870h2v2h-2zM1410 870h2v2h-2zM1430 870h2v2h-2zM70 890h2v2h-2zM90 890h2v2h-2zM110 890h2v2h-2zM130 890h2v2h-2zM150 890h2v2h-2zM170 890h2v2h-2zM190 890h2v2h-2zM210 890h2v2h-2zM230 890h2v2h-2zM250 890h2v2h-2zM270 890h2v2h-2zM290 890h2v2h-2zM310 890h2v2h-2zM330 890h2v2h-2zM350 890h2v2h-2zM370 890h2v2h-2zM1190 890h2v2h-2zM1210 890h2v2h-2zM1230 890h2v2h-2zM1250 890h2v2h-2zM1270 890h2v2h-2zM1290 890h2v2h-2zM1310 890h2v2h-2zM1330 890h2v2h-2zM1350 890h2v2h-2zM1370 890h2v2h-2zM1390 890h2v2h-2zM1410 890h2v2h-2zM1430 890h2v2h-2z" fill="#55677A" opacity=".42"/>
-        <path d="M1040 300V385H760V470M760 470V545H600V620M760 470V585H720V700M760 470V555H860V640M1040 300V410H1040V520M1040 520V620H960V720M1040 520V640H1100V760M1040 520V585H1200V650M1040 300V365H1300V430M1300 430V350H1250V270M1300 430V515H1380V600M1300 430V575H1290V720" fill="none" stroke="#6CABDD" stroke-opacity=".22"/>
-        <path d="M1033 293h14v14h-14zM755 465h10v10h-10zM597 617h6v6h-6zM717 697h6v6h-6zM857 637h6v6h-6zM1035 515h10v10h-10zM957 717h6v6h-6zM1097 757h6v6h-6zM1197 647h6v6h-6zM1295 425h10v10h-10zM1247 267h6v6h-6zM1377 597h6v6h-6zM1287 717h6v6h-6z" fill="#6CABDD" fill-opacity=".5"/>
-      </svg>
-      <div class="hero__fade"></div>
-      <div class="wrap">
-        <h1>Right People,<br>Right Access</h1>
-        <div class="hero__foot">
-          <p class="status"><span class="dot" aria-hidden="true"></span>Open to new opportunities</p>
-          <div class="intro">
-            <div class="intro__box">
-              <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-              <strong>I manage who can get into what, and automate the parts nobody should do by hand.</strong>
-              <p>I'm Andy, an IT Technician II at a managed service provider. I run identity lifecycle, Conditional Access and MFA in Microsoft Entra ID across 30+ client environments, and build the automations that keep it consistent.</p>
-            </div>
-            <div class="actions">
-              <a class="btn" href="#work">View my work <span aria-hidden="true">&rarr;</span></a>
-              <a class="btn btn-ghost" href="resume.pdf" target="_blank" rel="noopener">Resume (PDF)<span class="sr-only">, opens in a new tab</span></a>
-            </div>
+      <div class="hero__water" aria-hidden="true">
+        <span class="w w--deep"></span>
+        <span class="w w--ocean"></span>
+        <span class="w w--low"></span>
+        <span class="w w--sky"></span>
+        <span class="w w--foam"></span>
+        <svg class="grain" width="100%" height="100%"><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#grain)"/></svg>
+      </div>
+      <div class="wrap hero__inner">
+        <h1 class="hero__title"><span class="sr-only">Andy Sanchez, identity and access management: </span><span class="hero__line">Right people,</span> <span class="hero__line hero__line--end"><em>right</em> access</span></h1>
+        <p class="facts-line"><span><span class="dot" aria-hidden="true"></span>Andy Sanchez</span><span>Identity &amp; access, Microsoft Entra ID</span><span>Manhattan, KS</span><span>On-site, hybrid or remote</span></p>
+        <div class="hero__intro">
+          <p class="hero__lede">I manage who can get into what, and automate the parts nobody should do by hand.</p>
+          <div class="actions">
+            <a class="btn" href="#work">View my work <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
+            <a class="btn btn-ghost" href="resume.pdf" target="_blank" rel="noopener">Resume (PDF)<span class="sr-only">, opens in a new tab</span></a>
           </div>
         </div>
+        <ul class="stats" aria-label="By the numbers">
+          <li><b>30+</b><span>client environments</span></li>
+          <li><b>80+</b><span>employee client on automated provisioning</span></li>
+          <li><b>580+</b><span>tickets in 12 months</span></li>
+          <li><b>70+</b><span>devices in Intune</span></li>
+        </ul>
       </div>
     </section>
 
-    <!-- NUMBERS -->
-    <section class="ruled" aria-label="By the numbers">
-      <ul class="tools stats">
-        <li><b>30+</b><span>client environments</span></li>
-        <li><b>80+</b><span>employees auto-provisioned</span></li>
-        <li><b>580+</b><span>tickets in 12 months</span></li>
-        <li><b>70+</b><span>devices enrolled in Intune</span></li>
-        <li><b>20+</b><span>runbooks and KB articles</span></li>
-        <li><b>3,000+</b><span>reviews tallied automatically</span></li>
-      </ul>
-    </section>
+    <!-- ABOUT + ACCESS DIAGRAM -->
+    <section class="section" id="about">
+      <div class="wrap">
+        <h2 class="statement">Most problems I solve start with an account that has the wrong access.</h2>
 
-    <!-- ABOUT -->
-    <section class="section ruled" id="about">
-      <div class="wrap two-col">
-        <div>
-          <p class="tag">[ About ]</p>
-          <h2>Most problems I solve start with an account that has the wrong access.</h2>
-        </div>
-        <div class="prose">
-          <p>At Revive IT I own identity work for 30+ client businesses: creating and removing accounts, setting who can reach what, and keeping sign-in rules the same from one tenant to the next.</p>
-          <p>That includes making Conditional Access and MFA one baseline policy across our Microsoft 365 tenants, and investigating accounts Huntress flags as compromised. I trace the Entra sign-in logs, rotate credentials, re-register MFA, and watch for it to happen again.</p>
-          <p>When a task repeats, I automate it with PowerShell, Azure Functions, Power Automate and REST APIs. I earned my Associate in Science in Computer Engineering Technology from Kansas City Kansas Community College in 2025, and I'm working toward the Microsoft SC-300 Identity and Access Administrator certification.</p>
+        <figure class="access" aria-labelledby="access-cap">
+          <svg class="access__svg access__svg--wide" viewBox="0 0 1200 240" aria-hidden="true">
+            <g class="access__wires">
+              <path class="wire w1" pathLength="1" d="M228 120H296"/>
+              <path class="wire w2" pathLength="1" d="M520 120H588"/>
+              <path class="wire w3" pathLength="1" d="M880 120H948"/>
+            </g>
+            <g class="access__node n1"><rect x=".5" y="50.5" width="227" height="139"/><text class="lbl" x="24" y="88">User</text><text class="main" x="24" y="128">Entra ID account</text><text class="sub" x="24" y="156">One identity per person</text></g>
+            <g class="access__node n2"><rect x="296.5" y="50.5" width="223" height="139"/><text class="lbl" x="320" y="88">Security group</text><text class="main" x="320" y="128">Membership</text><text class="sub" x="320" y="156">sets what the role can reach</text></g>
+            <g class="access__node n3"><rect x="588.5" y="20.5" width="291" height="199"/><text class="lbl" x="612" y="58">Conditional Access</text><path class="tick" d="M614 100l6 6 12-13"/><text class="main" x="644" y="106">MFA required</text><path class="tick" d="M614 146l6 6 12-13"/><text class="main" x="644" y="152">Compliant device</text><text class="sub" x="612" y="194">checked at every sign-in</text></g>
+            <g class="access__node n4 is-key"><rect x="948.5" y="50.5" width="251" height="139"/><text class="lbl" x="972" y="88">App</text><text class="main main--key" x="972" y="128">Access granted</text><text class="sub" x="972" y="156">right person, right conditions</text></g>
+          </svg>
+          <svg class="access__svg access__svg--tall" viewBox="0 0 320 660" aria-hidden="true">
+            <g class="access__wires">
+              <path class="wire w1" pathLength="1" d="M40 120V176"/>
+              <path class="wire w2" pathLength="1" d="M40 296V352"/>
+              <path class="wire w3" pathLength="1" d="M40 532V588"/>
+            </g>
+            <g class="access__node n1"><rect x=".5" y=".5" width="319" height="119"/><text class="lbl" x="20" y="36">User</text><text class="main" x="20" y="72">Entra ID account</text><text class="sub" x="20" y="98">One identity per person</text></g>
+            <g class="access__node n2"><rect x=".5" y="176.5" width="319" height="119"/><text class="lbl" x="20" y="212">Security group</text><text class="main" x="20" y="248">Membership</text><text class="sub" x="20" y="274">sets what the role can reach</text></g>
+            <g class="access__node n3"><rect x=".5" y="352.5" width="319" height="179"/><text class="lbl" x="20" y="388">Conditional Access</text><path class="tick" d="M22 422l6 6 12-13"/><text class="main" x="52" y="428">MFA required</text><path class="tick" d="M22 466l6 6 12-13"/><text class="main" x="52" y="472">Compliant device</text><text class="sub" x="20" y="510">checked at every sign-in</text></g>
+            <g class="access__node n4 is-key"><rect x=".5" y="588.5" width="319" height="71"/><text class="lbl" x="20" y="618">App</text><text class="main main--key" x="20" y="644">Access granted</text></g>
+          </svg>
+          <figcaption id="access-cap">One access decision, simplified: the account, the group that grants the role, the Conditional Access checks (MFA and a compliant device), then the app.</figcaption>
+        </figure>
+
+        <div class="about__body">
+          <div class="prose">
+            <p>At Revive IT I own identity work for 30+ client businesses: creating and removing accounts, setting who can reach what, and keeping sign-in rules the same from one tenant to the next.</p>
+            <p>That includes making Conditional Access and MFA one baseline policy across our Microsoft 365 tenants, and investigating accounts that Huntress (identity threat detection) flags as compromised. I trace the Entra sign-in logs, rotate credentials, re-register MFA, and watch for it to happen again.</p>
+            <p>When a task repeats, I automate it with PowerShell, Azure Functions, Power Automate and REST APIs. I earned my Associate in Science in Computer Engineering Technology from Kansas City Kansas Community College in 2025, and I'm working toward the Microsoft SC-300 Identity and Access Administrator certification.</p>
+          </div>
           <ul class="social">
             <li><a href="https://www.linkedin.com/in/j-andysanchez/">LinkedIn</a></li>
             <li><a href="https://github.com/Jose-A-Sanchez">GitHub</a></li>
@@ -108,14 +122,90 @@
       </div>
     </section>
 
-    <!-- EXPERIENCE -->
-    <section class="section ruled" id="experience">
+    <!-- WORK -->
+    <section class="section" id="work">
       <div class="wrap">
         <div class="section-head">
-          <p class="tag">[ Experience ]</p>
+          <h2>Automation I've built for clients</h2>
+          <p class="sub">Built at Revive IT. Client names are left out.</p>
+        </div>
+        <div class="rows">
+          <article class="auto">
+            <p class="auto__result"><b>80+</b><span>employee client, new-hire accounts with no handoff</span></p>
+            <div class="auto__main">
+              <h3>HR-to-Entra provisioning</h3>
+              <p>New hires entered in Paylocity (HR system) get an Entra ID account, mailbox and licenses automatically for an 80+ employee client. No ticket, no manual handoff. Deprovisioning is in final development.</p>
+              <ol class="flow" aria-label="How it runs">
+                <li>Paylocity new hire</li>
+                <li>Azure Function</li>
+                <li class="is-key">Entra user, mailbox, license</li>
+              </ol>
+            </div>
+            <ul class="auto__stack" aria-label="Built with"><li>Entra ID</li><li>Paylocity API</li><li>PowerShell</li><li>Azure Functions</li></ul>
+          </article>
+          <article class="auto">
+            <p class="auto__result"><b>6</b><span>key-secured office TVs with live stats</span></p>
+            <div class="auto__main">
+              <h3>Live sales dashboard</h3>
+              <p>Replaced manual ServiceTitan (field service software) report pulls by every department manager at a plumbing and HVAC company with live stats on six key-secured office TVs, plus a manager portal for corrections.</p>
+              <ol class="flow" aria-label="How it runs">
+                <li>ServiceTitan API</li>
+                <li>Azure Function and Blob Storage</li>
+                <li class="is-key">Office TVs and manager portal</li>
+              </ol>
+            </div>
+            <ul class="auto__stack" aria-label="Built with"><li>ServiceTitan API</li><li>Azure Functions</li><li>Blob Storage</li></ul>
+          </article>
+          <article class="auto">
+            <p class="auto__result"><b>5</b><span>manual steps removed per incident</span></p>
+            <div class="auto__main">
+              <h3>Automated BSOD triage</h3>
+              <p>A blue-screen alert in Syncro RMM (remote monitoring) now runs the crash dump through WinDbg (Microsoft's crash-dump debugger) with AI-assisted triage and lands in the ticket, removing five manual steps per incident.</p>
+              <ol class="flow" aria-label="How it runs">
+                <li>Syncro blue-screen alert</li>
+                <li>Azure Function and WinDbg</li>
+                <li class="is-key">Triage in the ticket</li>
+              </ol>
+            </div>
+            <ul class="auto__stack" aria-label="Built with"><li>Syncro RMM</li><li>Azure Functions</li><li>WinDbg</li></ul>
+          </article>
+          <article class="auto">
+            <p class="auto__result"><b>Daily</b><span>use, in place of a paid subscription</span></p>
+            <div class="auto__main">
+              <h3>Cloud fax</h3>
+              <p>An automation sold to clients: a cloud fax system in daily use that replaced a paid subscription.</p>
+              <ol class="flow" aria-label="How it runs">
+                <li>Paid fax subscription</li>
+                <li>Cloud fax system</li>
+                <li class="is-key">In daily use</li>
+              </ol>
+            </div>
+            <ul class="auto__stack" aria-label="Built with"><li>Telnyx</li><li>Power Automate</li><li>REST APIs</li></ul>
+          </article>
+          <article class="auto">
+            <p class="auto__result"><b>3,000+</b><span>reviews tallied automatically</span></p>
+            <div class="auto__main">
+              <h3>Google Reviews leaderboard</h3>
+              <p>An automation sold to clients: a Google Reviews leaderboard that ended manual bonus tallying across 3,000+ reviews.</p>
+              <ol class="flow" aria-label="How it runs">
+                <li>Google Reviews</li>
+                <li>Automatic tally</li>
+                <li class="is-key">Bonus leaderboard</li>
+              </ol>
+            </div>
+            <ul class="auto__stack" aria-label="Built with, shared with the cloud fax"><li>Shared with the cloud fax:</li><li>Telnyx</li><li>Power Automate</li><li>REST APIs</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="wrap">
+        <div class="section-head">
           <h2>Where I've worked</h2>
         </div>
-        <ol class="jobs">
+        <ol class="rows jobs">
           <li class="job">
             <div class="job__head">
               <h3>IT Technician II</h3>
@@ -133,7 +223,7 @@
               <h4>Identity operations &amp; support</h4>
               <ul>
                 <li>Resolved 580+ tickets across 30+ businesses in 12 months, including account, permission and MFA issues, and wrote 20+ knowledge base articles and runbooks.</li>
-                <li>Reconcile Microsoft 365 licenses monthly across managed tenants against Pax8 billing, and review SharePoint and department security groups, removing users from confidential sites to enforce least-privilege access.</li>
+                <li>Reconcile Microsoft 365 licenses monthly across managed tenants against Pax8 (Microsoft license distributor) billing, and review SharePoint and department security groups, removing users from confidential sites to enforce least-privilege access.</li>
               </ul>
             </div>
           </li>
@@ -154,51 +244,23 @@
       </div>
     </section>
 
-    <!-- WORK -->
-    <section class="section ruled" id="work">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="tag">[ Work ]</p>
-          <h2>Automation I've built for clients</h2>
-          <p class="sub">Built at Revive IT. Client names are left out.</p>
-        </div>
-        <div class="work">
-          <article class="work__item">
-            <h3>HR-to-Entra provisioning</h3>
-            <p>New hires entered in Paylocity get an Entra ID account, mailbox and licenses automatically for an 80+ employee client. No ticket, no manual handoff. Deprovisioning is in final development.</p>
-            <ul class="stack"><li>Entra ID</li><li>Paylocity API</li><li>PowerShell</li><li>Azure Functions</li></ul>
-          </article>
-          <article class="work__item">
-            <h3>Live sales dashboard</h3>
-            <p>Replaced manual ServiceTitan report pulls by every department manager at a plumbing and HVAC company with live stats on six key-secured office TVs, plus a manager portal for corrections.</p>
-            <ul class="stack"><li>ServiceTitan API</li><li>Azure Functions</li><li>Blob Storage</li></ul>
-          </article>
-          <article class="work__item">
-            <h3>Automated BSOD triage</h3>
-            <p>A blue-screen alert in Syncro RMM now runs the crash dump through WinDbg with AI-assisted triage and lands in the ticket, removing five manual steps per incident.</p>
-            <ul class="stack"><li>Syncro RMM</li><li>Azure Functions</li><li>WinDbg</li></ul>
-          </article>
-          <article class="work__item">
-            <h3>Cloud fax and reviews leaderboard</h3>
-            <p>Automations sold to clients: a cloud fax system in daily use that replaced a paid subscription, and a Google Reviews leaderboard that ended manual bonus tallying across 3,000+ reviews.</p>
-            <ul class="stack"><li>Telnyx</li><li>Power Automate</li><li>REST APIs</li></ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <!-- PROJECTS -->
-    <section class="section ruled" id="projects">
+    <section class="section" id="projects">
       <div class="wrap">
         <div class="section-head">
-          <p class="tag">[ Side projects ]</p>
           <h2>Things I build on my own time</h2>
           <p class="sub">Each one is live or in daily use. Click through for the problem, the build, and what I'd change.</p>
         </div>
 
-        <div class="projects">
-          <article class="project">
-            <div class="project__visual"><div class="vlans" role="group" aria-label="Three VLANs leaving the UniFi switch">
+        <div class="rows">
+          <article class="proj">
+            <div class="proj__text">
+              <h3><a class="proj__link" href="projects/homelab.html">Homelab infrastructure</a></h3>
+              <p>A segmented home network and virtualization host running video surveillance, DNS filtering and a service dashboard.</p>
+              <ul class="auto__stack" aria-label="Built with"><li>Proxmox</li><li>UniFi</li><li>VLANs</li><li>Docker</li><li>LXC</li></ul>
+              <span class="proj__more" aria-hidden="true">Read the case study <svg class="arrow" viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span>
+            </div>
+            <div class="proj__visual proj__visual--panel"><div class="vlans" role="group" aria-label="Three VLANs leaving the UniFi switch">
   <div class="vlans__hub">UniFi 8-port switch</div>
   <svg class="vlans__wires" viewBox="0 0 100 300" preserveAspectRatio="none" aria-hidden="true">
     <path d="M0 150H50V50H100"/><path d="M0 150H100"/><path d="M0 150H50V250H100"/>
@@ -209,121 +271,110 @@
     <li><b>Guest</b><span>internet access only</span></li>
   </ul>
 </div></div>
-            <div class="project-body">
-              <h3>Homelab infrastructure</h3>
-              <p>A segmented home network and virtualization host running video surveillance, DNS filtering and a service dashboard.</p>
-              <ul class="stack"><li>Proxmox</li><li>UniFi</li><li>VLANs</li><li>Docker</li><li>LXC</li></ul>
-              <a class="more" href="projects/homelab.html">Read the case study</a>
-            </div>
           </article>
 
-          <article class="project">
-            <div class="project__visual"><div class="browser">
-  <div class="browser__bar">zactexllc.com</div>
-  <div class="browser__view"><img src="photos/zactex-site.webp" alt="Home page of the ZAC-TEX Construction &amp; Roofing website" width="1440" height="900" loading="lazy" decoding="async"></div>
-</div></div>
-            <div class="project-body">
-              <h3>ZAC-TEX Construction & Roofing</h3>
+          <article class="proj">
+            <div class="proj__text">
+              <h3><a class="proj__link" href="projects/zactex.html">ZAC-TEX Construction &amp; Roofing</a></h3>
               <p>Full web presence for a Texas roofing company: bilingual site, domain, DNS security, and business email.</p>
-              <ul class="stack"><li>HTML/CSS/JS</li><li>Cloudflare</li><li>DNSSEC</li><li>Exchange Online</li></ul>
-              <a class="more" href="projects/zactex.html">Read the case study</a>
+              <ul class="auto__stack" aria-label="Built with"><li>HTML/CSS/JS</li><li>Cloudflare</li><li>DNSSEC</li><li>Exchange Online</li></ul>
+              <span class="proj__more" aria-hidden="true">Read the case study <svg class="arrow" viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span>
+            </div>
+            <div class="proj__visual">
+              <div class="mock">
+                <div class="browser mock__desk">
+                  <div class="browser__bar">zactexllc.com</div>
+                  <div class="browser__view"><img src="photos/zactex-site.webp" alt="Home page of the ZAC-TEX Construction &amp; Roofing website" width="1440" height="900" loading="lazy" decoding="async"></div>
+                </div>
+                <div class="phone mock__phone"><img src="photos/zactex-phone.webp" alt="The ZAC-TEX website on a phone" width="480" height="900" loading="lazy" decoding="async"></div>
+              </div>
             </div>
           </article>
 
-          <article class="project">
-            <div class="project__visual"><div class="browser">
-  <div class="browser__bar">sancheztruckservices.com</div>
-  <div class="browser__view"><img src="photos/truck-site.webp" alt="Sanchez Truck Services sign-in screen, with Schedule, My Jobs, Pay, Info and Owner tabs" width="900" height="620" loading="lazy" decoding="async"></div>
-</div></div>
-            <div class="project-body">
-              <h3>Sanchez Truck Services</h3>
+          <article class="proj">
+            <div class="proj__text">
+              <h3><a class="proj__link" href="projects/truck-services.html">Sanchez Truck Services</a></h3>
               <p>Online scheduling for a semi-truck greasing business, with customer accounts and an owner panel for managing bookings.</p>
-              <ul class="stack"><li>Firebase Auth</li><li>Firestore</li><li>GitHub Pages</li></ul>
-              <a class="more" href="projects/truck-services.html">Read the case study</a>
+              <ul class="auto__stack" aria-label="Built with"><li>Firebase Auth</li><li>Firestore</li><li>GitHub Pages</li></ul>
+              <span class="proj__more" aria-hidden="true">Read the case study <svg class="arrow" viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span>
+            </div>
+            <div class="proj__visual">
+              <div class="mock mock--single">
+                <div class="browser mock__desk">
+                  <div class="browser__bar">sancheztruckservices.com</div>
+                  <div class="browser__view browser__view--natural"><img src="photos/truck-site.webp" alt="Sanchez Truck Services sign-in screen, with Schedule, My Jobs, Pay, Info and Owner tabs" width="900" height="620" loading="lazy" decoding="async"></div>
+                </div>
+              </div>
             </div>
           </article>
 
-          <article class="project">
-            <div class="project__visual"><div class="playlist" role="group" aria-label="The morning playlist, in order">
+          <article class="proj">
+            <div class="proj__text">
+              <h3><a class="proj__link" href="projects/surge.html">Surge</a></h3>
+              <p>A self-hosted morning alarm app that builds a daily audio playlist from chant, text-to-speech, and daily readings.</p>
+              <ul class="auto__stack" aria-label="Built with"><li>Python</li><li>Flask</li><li>launchd</li><li>REST APIs</li></ul>
+              <span class="proj__more" aria-hidden="true">Read the case study <svg class="arrow" viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span>
+            </div>
+            <div class="proj__visual proj__visual--panel"><div class="playlist" role="group" aria-label="The morning playlist, in order">
   <div class="track"><p class="track__name">Chant <span>Gregorian</span></p><svg viewBox="0 0 448 24" preserveAspectRatio="none" aria-hidden="true"><path d="M0 1h3v22h-3zM5 7.5h3v9h-3zM10 4h3v16h-3zM15 1h3v22h-3zM20 8h3v8h-3zM25 2.5h3v19h-3zM30 3.5h3v17h-3zM35 5h3v14h-3zM40 9.5h3v5h-3zM45 9h3v6h-3zM50 2.5h3v19h-3zM55 8.5h3v7h-3zM60 8h3v8h-3zM65 1.5h3v21h-3zM70 5h3v14h-3zM75 5.5h3v13h-3zM80 1.5h3v21h-3zM85 7h3v10h-3zM90 4.5h3v15h-3zM95 8.5h3v7h-3zM100 1h3v22h-3zM105 7.5h3v9h-3zM110 8h3v8h-3zM115 8h3v8h-3zM120 1h3v22h-3zM125 1.5h3v21h-3zM130 8.5h3v7h-3zM135 4h3v16h-3zM140 3.5h3v17h-3zM145 1.5h3v21h-3zM150 3h3v18h-3zM155 2.5h3v19h-3zM160 5.5h3v13h-3zM165 4h3v16h-3zM170 5.5h3v13h-3zM175 6.5h3v11h-3zM180 7h3v10h-3zM185 8h3v8h-3zM190 1h3v22h-3zM195 4h3v16h-3zM200 5h3v14h-3zM205 3.5h3v17h-3zM210 7.5h3v9h-3zM215 4.5h3v15h-3zM220 6.5h3v11h-3zM225 3h3v18h-3zM230 1.5h3v21h-3zM235 5.5h3v13h-3zM240 4.5h3v15h-3zM245 3h3v18h-3zM250 1h3v22h-3zM255 5.5h3v13h-3zM260 3.5h3v17h-3zM265 1h3v22h-3zM270 1h3v22h-3zM275 5h3v14h-3zM280 9h3v6h-3zM285 6h3v12h-3zM290 2.5h3v19h-3zM295 1h3v22h-3zM300 7h3v10h-3zM305 5h3v14h-3zM310 7.5h3v9h-3zM315 3h3v18h-3zM320 2h3v20h-3zM325 6.5h3v11h-3zM330 6h3v12h-3zM335 9.5h3v5h-3zM340 8.5h3v7h-3zM345 7h3v10h-3zM350 8h3v8h-3zM355 9h3v6h-3zM360 8.5h3v7h-3zM365 3h3v18h-3zM370 1.5h3v21h-3zM375 8h3v8h-3zM380 5h3v14h-3zM385 9.5h3v5h-3zM390 4h3v16h-3zM395 7h3v10h-3zM400 3.5h3v17h-3zM405 3h3v18h-3zM410 5h3v14h-3zM415 4.5h3v15h-3zM420 7.5h3v9h-3zM425 3h3v18h-3zM430 3h3v18h-3zM435 5h3v14h-3zM440 1h3v22h-3zM445 8h3v8h-3z"/></svg></div>
   <div class="track"><p class="track__name">Quote read aloud <span>ElevenLabs</span></p><svg viewBox="0 0 448 24" preserveAspectRatio="none" aria-hidden="true"><path d="M0 4h3v16h-3zM5 2.5h3v19h-3zM10 5.5h3v13h-3zM15 9.5h3v5h-3zM20 5.5h3v13h-3zM25 1h3v22h-3zM30 4h3v16h-3zM35 6h3v12h-3zM40 1.5h3v21h-3zM45 8.5h3v7h-3zM50 4.5h3v15h-3zM55 8.5h3v7h-3zM60 4h3v16h-3zM65 7.5h3v9h-3zM70 5.5h3v13h-3zM75 6h3v12h-3zM80 8.5h3v7h-3zM85 1h3v22h-3zM90 9.5h3v5h-3zM95 3h3v18h-3zM100 3.5h3v17h-3zM105 5.5h3v13h-3zM110 2.5h3v19h-3zM115 1.5h3v21h-3zM120 9h3v6h-3zM125 5h3v14h-3zM130 9h3v6h-3zM135 8h3v8h-3zM140 3h3v18h-3zM145 9h3v6h-3zM150 2h3v20h-3zM155 4h3v16h-3zM160 4.5h3v15h-3zM165 7.5h3v9h-3zM170 6.5h3v11h-3zM175 8.5h3v7h-3zM180 5h3v14h-3zM185 6.5h3v11h-3zM190 7h3v10h-3zM195 6h3v12h-3zM200 9.5h3v5h-3zM205 6.5h3v11h-3zM210 6h3v12h-3zM215 9h3v6h-3zM220 7h3v10h-3zM225 9.5h3v5h-3zM230 2.5h3v19h-3zM235 5h3v14h-3zM240 6.5h3v11h-3zM245 9h3v6h-3zM250 2.5h3v19h-3zM255 5h3v14h-3zM260 8h3v8h-3zM265 5.5h3v13h-3zM270 6.5h3v11h-3zM275 3h3v18h-3zM280 3h3v18h-3zM285 8.5h3v7h-3zM290 7.5h3v9h-3zM295 4.5h3v15h-3zM300 6.5h3v11h-3zM305 2h3v20h-3zM310 1.5h3v21h-3zM315 2h3v20h-3zM320 5h3v14h-3zM325 3.5h3v17h-3zM330 8h3v8h-3zM335 1.5h3v21h-3zM340 5h3v14h-3zM345 1.5h3v21h-3zM350 5h3v14h-3zM355 5h3v14h-3zM360 4h3v16h-3zM365 2.5h3v19h-3zM370 5h3v14h-3zM375 4.5h3v15h-3zM380 7.5h3v9h-3zM385 1h3v22h-3zM390 5.5h3v13h-3zM395 8.5h3v7h-3zM400 8.5h3v7h-3zM405 6.5h3v11h-3zM410 5h3v14h-3zM415 2.5h3v19h-3zM420 9.5h3v5h-3zM425 4h3v16h-3zM430 7h3v10h-3zM435 6.5h3v11h-3zM440 7h3v10h-3zM445 4.5h3v15h-3z"/></svg></div>
   <div class="track"><p class="track__name">More chant</p><svg viewBox="0 0 448 24" preserveAspectRatio="none" aria-hidden="true"><path d="M0 3h3v18h-3zM5 8h3v8h-3zM10 2.5h3v19h-3zM15 7.5h3v9h-3zM20 8h3v8h-3zM25 9.5h3v5h-3zM30 7h3v10h-3zM35 9h3v6h-3zM40 4.5h3v15h-3zM45 8h3v8h-3zM50 7.5h3v9h-3zM55 1.5h3v21h-3zM60 3.5h3v17h-3zM65 6h3v12h-3zM70 5.5h3v13h-3zM75 4.5h3v15h-3zM80 9h3v6h-3zM85 6h3v12h-3zM90 8.5h3v7h-3zM95 5.5h3v13h-3zM100 9.5h3v5h-3zM105 3.5h3v17h-3zM110 6.5h3v11h-3zM115 3h3v18h-3zM120 5h3v14h-3zM125 2.5h3v19h-3zM130 3.5h3v17h-3zM135 3.5h3v17h-3zM140 4h3v16h-3zM145 9.5h3v5h-3zM150 4.5h3v15h-3zM155 4.5h3v15h-3zM160 7h3v10h-3zM165 9.5h3v5h-3zM170 1h3v22h-3zM175 2h3v20h-3zM180 2.5h3v19h-3zM185 4.5h3v15h-3zM190 5h3v14h-3zM195 5.5h3v13h-3zM200 4.5h3v15h-3zM205 8.5h3v7h-3zM210 4h3v16h-3zM215 5h3v14h-3zM220 7h3v10h-3zM225 5h3v14h-3zM230 2h3v20h-3zM235 1h3v22h-3zM240 2.5h3v19h-3zM245 2h3v20h-3zM250 6h3v12h-3zM255 3.5h3v17h-3zM260 5.5h3v13h-3zM265 9.5h3v5h-3zM270 2h3v20h-3zM275 5.5h3v13h-3zM280 3.5h3v17h-3zM285 4h3v16h-3zM290 2h3v20h-3zM295 4h3v16h-3zM300 9h3v6h-3zM305 1.5h3v21h-3zM310 5.5h3v13h-3zM315 2h3v20h-3zM320 1h3v22h-3zM325 9h3v6h-3zM330 9.5h3v5h-3zM335 2h3v20h-3zM340 6h3v12h-3zM345 7h3v10h-3zM350 7.5h3v9h-3zM355 4h3v16h-3zM360 2h3v20h-3zM365 4.5h3v15h-3zM370 2.5h3v19h-3zM375 7h3v10h-3zM380 6h3v12h-3zM385 1h3v22h-3zM390 3h3v18h-3zM395 9h3v6h-3zM400 8h3v8h-3zM405 3.5h3v17h-3zM410 5h3v14h-3zM415 6.5h3v11h-3zM420 2h3v20h-3zM425 9.5h3v5h-3zM430 6.5h3v11h-3zM435 9.5h3v5h-3zM440 5h3v14h-3zM445 4.5h3v15h-3z"/></svg></div>
   <div class="track"><p class="track__name">Daily readings <span>USCCB RSS</span></p><svg viewBox="0 0 448 24" preserveAspectRatio="none" aria-hidden="true"><path d="M0 4h3v16h-3zM5 3.5h3v17h-3zM10 3h3v18h-3zM15 4.5h3v15h-3zM20 1h3v22h-3zM25 2.5h3v19h-3zM30 4h3v16h-3zM35 3h3v18h-3zM40 7.5h3v9h-3zM45 8h3v8h-3zM50 8h3v8h-3zM55 4.5h3v15h-3zM60 2.5h3v19h-3zM65 8h3v8h-3zM70 6h3v12h-3zM75 1.5h3v21h-3zM80 5.5h3v13h-3zM85 1h3v22h-3zM90 4h3v16h-3zM95 3.5h3v17h-3zM100 7.5h3v9h-3zM105 3h3v18h-3zM110 8h3v8h-3zM115 1h3v22h-3zM120 7.5h3v9h-3zM125 9.5h3v5h-3zM130 9.5h3v5h-3zM135 4.5h3v15h-3zM140 7h3v10h-3zM145 6h3v12h-3zM150 1.5h3v21h-3zM155 2h3v20h-3zM160 6.5h3v11h-3zM165 7.5h3v9h-3zM170 4.5h3v15h-3zM175 2.5h3v19h-3zM180 1.5h3v21h-3zM185 4.5h3v15h-3zM190 7h3v10h-3zM195 9h3v6h-3zM200 3h3v18h-3zM205 6.5h3v11h-3zM210 3.5h3v17h-3zM215 6.5h3v11h-3zM220 4h3v16h-3zM225 1h3v22h-3zM230 8h3v8h-3zM235 4h3v16h-3zM240 9h3v6h-3zM245 3.5h3v17h-3zM250 9.5h3v5h-3zM255 9.5h3v5h-3zM260 1h3v22h-3zM265 8h3v8h-3zM270 9.5h3v5h-3zM275 4.5h3v15h-3zM280 7h3v10h-3zM285 7.5h3v9h-3zM290 7h3v10h-3zM295 5h3v14h-3zM300 6h3v12h-3zM305 6.5h3v11h-3zM310 6.5h3v11h-3zM315 5h3v14h-3zM320 5h3v14h-3zM325 8h3v8h-3zM330 1h3v22h-3zM335 2h3v20h-3zM340 4.5h3v15h-3zM345 2.5h3v19h-3zM350 9.5h3v5h-3zM355 8.5h3v7h-3zM360 6.5h3v11h-3zM365 1.5h3v21h-3zM370 9.5h3v5h-3zM375 9h3v6h-3zM380 7h3v10h-3zM385 1.5h3v21h-3zM390 3.5h3v17h-3zM395 6.5h3v11h-3zM400 6.5h3v11h-3zM405 8h3v8h-3zM410 5h3v14h-3zM415 9h3v6h-3zM420 8.5h3v7h-3zM425 9.5h3v5h-3zM430 5h3v14h-3zM435 4h3v16h-3zM440 7h3v10h-3zM445 3.5h3v17h-3z"/></svg></div>
 </div></div>
-            <div class="project-body">
-              <h3>Surge</h3>
-              <p>A self-hosted morning alarm app that builds a daily audio playlist from chant, text-to-speech, and daily readings.</p>
-              <ul class="stack"><li>Python</li><li>Flask</li><li>launchd</li><li>REST APIs</li></ul>
-              <a class="more" href="projects/surge.html">Read the case study</a>
-            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- SKILLS -->
-    <section class="section ruled" id="skills">
+    <!-- SKILLS + CREDENTIALS -->
+    <section class="section" id="skills">
       <div class="wrap">
         <div class="section-head">
-          <p class="tag">[ Skills ]</p>
-          <h2>What I work with day to day</h2>
+          <h2>Skills and credentials</h2>
         </div>
-        <div class="skills">
-          <div class="skill">
-            <h3>Identity &amp; access</h3>
-            <p>Microsoft Entra ID, Active Directory, Conditional Access, multifactor authentication, Intune, identity lifecycle, security groups, licensing.</p>
+        <div class="split">
+          <div>
+            <h3 class="col-title">What I work with day to day</h3>
+            <div class="rows">
+              <div class="kv">
+                <h4>Identity &amp; access</h4>
+                <p>Microsoft Entra ID, Active Directory, Conditional Access, multifactor authentication, Intune, identity lifecycle, security groups, licensing.</p>
+              </div>
+              <div class="kv">
+                <h4>Automation</h4>
+                <p>PowerShell, Azure Functions, Power Automate, REST APIs, Blob Storage, AI-assisted development.</p>
+              </div>
+              <div class="kv">
+                <h4>Systems &amp; security</h4>
+                <p>Huntress identity threat detection, Syncro RMM, Microsoft 365.</p>
+              </div>
+            </div>
           </div>
-          <div class="skill">
-            <h3>Automation</h3>
-            <p>PowerShell, Azure Functions, Power Automate, REST APIs, Blob Storage, AI-assisted development.</p>
-          </div>
-          <div class="skill">
-            <h3>Systems &amp; security</h3>
-            <p>Huntress identity threat detection, Syncro RMM, Microsoft 365.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CREDENTIALS -->
-    <section class="section ruled" id="credentials">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="tag">[ Credentials ]</p>
-          <h2>Education and certifications</h2>
-        </div>
-        <div class="creds">
-          <div class="cred">
-            <h3>Azure Fundamentals (AZ-900)</h3>
-            <dl>
-              <div><dt>Issuer</dt><dd>Microsoft</dd></div>
-              <div><dt>Earned</dt><dd>December 2026</dd></div>
-            </dl>
-          </div>
-          <div class="cred">
-            <h3>Identity and Access Administrator Associate (SC-300)</h3>
-            <dl>
-              <div><dt>Issuer</dt><dd>Microsoft</dd></div>
-              <div><dt>Status</dt><dd class="pending">Expected January 2027</dd></div>
-            </dl>
-          </div>
-          <div class="cred">
-            <h3>Associate in Science, Computer Engineering Technology</h3>
-            <dl>
-              <div><dt>School</dt><dd>Kansas City Kansas Community College</dd></div>
-              <div><dt>Honors</dt><dd>Cum Laude</dd></div>
-              <div><dt>Year</dt><dd>2025</dd></div>
-            </dl>
+          <div id="credentials">
+            <h3 class="col-title">Education and certifications</h3>
+            <div class="rows">
+              <div class="kv">
+                <h4>Azure Fundamentals (AZ-900)</h4>
+                <p>Microsoft · Earned December 2026</p>
+              </div>
+              <div class="kv">
+                <h4>Identity and Access Administrator Associate (SC-300)</h4>
+                <p>Microsoft · <span class="pending">Expected January 2027</span></p>
+              </div>
+              <div class="kv">
+                <h4>Associate in Science, Computer Engineering Technology</h4>
+                <p>Kansas City Kansas Community College · Cum Laude · 2025</p>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- FAQ -->
-    <section class="section ruled" id="faq">
-      <div class="wrap two-col">
-        <div>
-          <p class="tag">[ FAQ ]</p>
+    <section class="section" id="faq">
+      <div class="wrap split">
+        <div class="section-head">
           <h2>Quick answers for recruiters</h2>
           <p class="sub">Don't see your question? Send me a note below.</p>
         </div>
@@ -349,49 +400,49 @@
     </section>
 
     <!-- CONTACT -->
-    <section class="section ruled contact" id="contact">
-      <div class="wrap two-col">
-        <div>
-          <p class="tag">[ Contact ]</p>
-          <h2>Let's talk about your team.</h2>
-          <p class="sub">I usually reply within a day. You can also reach me at <a href="mailto:hello@jasanchez.net">hello@jasanchez.net</a>.</p>
-        </div>
-        <div class="contact-main">
+    <section class="section contact" id="contact">
+      <div class="wrap">
+        <h2 class="closer"><span class="dot" aria-hidden="true"></span>Let's talk</h2>
+        <p class="contact__lede">I usually reply within a day.</p>
+        <p class="recap">Manhattan, KS · on-site, hybrid or remote · two weeks' notice</p>
+        <div class="split contact__grid">
           <ul class="contact-links">
-            <li><a href="mailto:hello@jasanchez.net">hello@jasanchez.net</a></li>
-            <li><a href="https://www.linkedin.com/in/j-andysanchez/">LinkedIn</a></li>
-            <li><a href="resume.pdf" target="_blank" rel="noopener">Resume (PDF)<span class="sr-only">, opens in a new tab</span></a></li>
+            <li><a href="mailto:hello@jasanchez.net"><span class="contact-links__k">Email</span><span class="contact-links__v">hello@jasanchez.net</span></a></li>
+            <li><a href="https://www.linkedin.com/in/j-andysanchez/"><span class="contact-links__k">LinkedIn</span><span class="contact-links__v">in/j-andysanchez</span></a></li>
+            <li><a href="resume.pdf" target="_blank" rel="noopener"><span class="contact-links__k">Resume</span><span class="contact-links__v">Resume (PDF)</span><span class="sr-only">, opens in a new tab</span></a></li>
           </ul>
-          <!-- Contact form. It stays hidden until a Formspree form ID is pasted into data-formspree-id below. -->
-          <form class="form" data-formspree-id="" method="POST" novalidate hidden>
-            <div class="field">
-              <label for="f-name">Name</label>
-              <input id="f-name" name="name" autocomplete="name" required aria-describedby="f-name-err">
-              <p class="field-error" id="f-name-err"></p>
-            </div>
-            <div class="field">
-              <label for="f-email">Email</label>
-              <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="f-email-err">
-              <p class="field-error" id="f-email-err"></p>
-            </div>
-            <div class="field">
-              <label for="f-company">Company <span class="muted">(optional)</span></label>
-              <input id="f-company" name="company" autocomplete="organization">
-            </div>
-            <div class="field">
-              <label for="f-message">Message</label>
-              <textarea id="f-message" name="message" rows="5" required aria-describedby="f-message-err"></textarea>
-              <p class="field-error" id="f-message-err"></p>
-            </div>
-            <button class="btn" type="submit">Send message</button>
-            <p class="form-status" role="status" aria-live="polite"></p>
-          </form>
+          <div class="contact__form">
+            <!-- Contact form. It stays hidden until a Formspree form ID is pasted into data-formspree-id below. -->
+            <form class="form" data-formspree-id="" method="POST" novalidate hidden>
+              <div class="field">
+                <label for="f-name">Name</label>
+                <input id="f-name" name="name" autocomplete="name" required aria-describedby="f-name-err">
+                <p class="field-error" id="f-name-err"></p>
+              </div>
+              <div class="field">
+                <label for="f-email">Email</label>
+                <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="f-email-err">
+                <p class="field-error" id="f-email-err"></p>
+              </div>
+              <div class="field">
+                <label for="f-company">Company <span class="muted">(optional)</span></label>
+                <input id="f-company" name="company" autocomplete="organization">
+              </div>
+              <div class="field">
+                <label for="f-message">Message</label>
+                <textarea id="f-message" name="message" rows="5" required aria-describedby="f-message-err"></textarea>
+                <p class="field-error" id="f-message-err"></p>
+              </div>
+              <button class="btn" type="submit">Send message</button>
+              <p class="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer ruled">
+  <footer class="footer">
     <div class="wrap footer-inner">
       <p>Andy Sanchez, identity and access management, Kansas.</p>
       <nav aria-label="Footer">
@@ -400,6 +451,7 @@
         <a href="https://www.linkedin.com/in/j-andysanchez/">LinkedIn</a>
       </nav>
       <p class="muted">&copy; <span id="year">2026</span> Andy Sanchez</p>
+      <p class="credit">Design inspired by <a href="https://www.figma.com/community/file/1492612133091338248">PORTFOLIO–GO™ by 3day.studio</a>, CC BY 4.0</p>
     </div>
   </footer>
 

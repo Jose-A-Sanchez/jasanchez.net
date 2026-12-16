@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-16T03:17:13.631Z",
+        "reason": "Divider-row layout from REDESIGN-BRIEF.md: hero stats align flush to the content column and FAQ rows start at a 1px top rule; text is spaced by row padding, not boxed"
+      }
+    ]
+  }
+}
